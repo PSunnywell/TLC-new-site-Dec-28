@@ -1,113 +1,106 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Accessibility testing and evaluation tools for digital content.">
-  <title>Accessibility Tools | UCLA Digital Accessibility</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Accessibility testing and evaluation tools for digital content." name="description"/>
+<title>Accessibility Tools | UCLA Digital Accessibility</title>
+<link href="styles.css" rel="stylesheet"/>
+<style>
+#main-content { padding-top: 1.5rem; }
+.tools-back { margin: 0 0 1rem; }
+.tools-back a { color: #005587; }
+#tools-resources { border-top: 1px solid #2774AE; padding-top: 1rem; margin-top: 0; }
+#tools-resources > h2 { margin: 0 0 .5rem; }
+.tools-intro { margin: 0 0 1rem; }
+.tools-support { margin-top: 2rem; }
+</style></head>
 <body>
-
 <a class="skip-link" href="#main-content">Skip to main content</a>
-
 <header class="site-header">
-  <div class="header-inner">
-    <a class="site-brand" href="index.html" aria-label="UCLA Digital Accessibility home">
-        <img class="site-brand-logo" src="images/logo_UCLA_blue_boxed.png" alt="UCLA">
-        <span class="site-brand-text">
+<div class="header-inner">
+<a aria-label="UCLA Digital Accessibility home" class="site-brand" href="index.html">
+<img alt="UCLA" class="site-brand-logo" src="images/logo_UCLA_blue_boxed.png"/>
+<span class="site-brand-text">
           Teaching and Learning Center
           <small>Resources and support</small>
-        </span>
-      </a>
-
-    <nav class="primary-nav" aria-label="Primary navigation">
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="resources.html">Resources</a></li>
-        <li><a href="training.html">Training</a></li>
-        <li><a href="support.html">Get Help</a></li>
-      </ul>
-    </nav>
-  </div>
+</span>
+</a>
+<nav aria-label="Primary navigation" class="primary-nav">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="tools-and-techniques.html">Tools &amp; Techniques</a></li>
+<li><a href="training.html">Workshops &amp; Classes</a></li>
+<li><a href="policies.html">Policies &amp; Standards</a></li>
+</ul>
+</nav>
+</div>
 <div class="site-search-row">
-  <search class="site-search" role="search">
-    <form action="search.html" method="get">
-      <label for="site-search-input">Search the site</label>
-      <input id="site-search-input" name="q" type="search" placeholder="Search the site" autocomplete="off">
-      <button type="submit">Search</button>
-    </form>
-  </search>
+<search class="site-search" role="search">
+<form action="search.html" method="get">
+<label for="site-search-input">Search the site</label>
+<input autocomplete="off" id="site-search-input" name="q" placeholder="Search the site" type="search"/>
+<button type="submit">Search</button>
+</form>
+</search>
 </div>
 </header>
-
-<section class="page-hero" aria-labelledby="page-title">
-  <div class="page-hero-inner">
-    <div class="breadcrumbs">
-      <a href="index.html">Home</a>
-      <span aria-hidden="true">/</span>
-      <span>Accessibility Tools</span>
-    </div>
-
-    <span class="eyebrow">Digital Accessibility</span>
-    <h1 id="page-title">Accessibility Tools</h1>
-    <p>Use practical tools to evaluate color, contrast, and other accessibility considerations in digital content.</p>
-  </div>
+<!-- =======================================================
+       HERO
+       ======================================================= -->
+<section aria-labelledby="page-title" class="hero">
+<div class="hero-inner" style="padding-bottom: 0.5rem;">
+<span class="eyebrow">
+        Teaching and Learning Center Digital Accessibility
+      </span>
+<br/>
+<h1 id="page-title" style="padding-top: 0.5rem;">Accessibility Tools</h1>
+<p style="margin-bottom: 0;">Use practical tools to evaluate color, contrast, and other accessibility considerations in digital content.</p>
+</div>
 </section>
-
+<!-- =======================================================
+       MAIN
+       ======================================================= -->
 <main id="main-content">
-
-  <section class="content-section" aria-labelledby="tools-heading">
-    <div class="section-heading">
-      <h2 id="tools-heading">Accessibility Tools</h2>
-      <p>Choose a tool below to begin an accessibility check or evaluation.</p>
-    </div>
-
-    <div class="topic-grid">
-
-      <a class="topic-card" href="https://webaim.org/resources/contrastchecker/bookmarklet">
-        <h3>WebAIM Color Contrast Checker Bookmarklet</h3>
-        <p>Check the contrast of content directly on a web page using WebAIM's Contrast Checker bookmarklet.</p>
-      </a>
-
-      <a class="topic-card" href="https://jansensan.github.io/color-contrast-matrix/">
-        <h3>Color Contrast Matrix Generator</h3>
-        <p>Compare multiple colors at once and review contrast relationships across a complete color palette.</p>
-      </a>
-
-      <a class="topic-card" href="https://color.adobe.com/create/color-accessibility">
-        <h3>Color Blindness Emulator</h3>
-        <p>Simulate common types of color blindness and evaluate whether a color palette remains distinguishable.</p>
-      </a>
-
-    </div>
-  </section>
-
-  <section class="content-section">
-    <div class="support-banner">
-      <div class="support-banner-text">
-        <h2>Need accessibility help?</h2>
-        <p>Contact the accessibility team for guidance, consultation, or assistance.</p>
-      </div>
-      <a class="support-button" href="support.html">Get accessibility support</a>
-    </div>
-  </section>
-
+<p class="tools-back"><a href="tools-and-techniques.html">← Back to Tools &amp; Techniques</a></p>
+<section aria-labelledby="tools-heading" id="tools-resources">
+<h2 id="tools-heading">Explore the tools</h2>
+<p class="tools-intro">Choose a tool below to begin an accessibility check or evaluation.</p>
+<div class="card-grid">
+<a class="resource-card is-dark" href="https://webaim.org/resources/contrastchecker/bookmarklet">
+<h3>WebAIM Color Contrast Checker Bookmarklet</h3>
+<p>Check the contrast of content directly on a web page using WebAIM's Contrast Checker bookmarklet.</p>
+</a>
+<a class="resource-card is-dark" href="https://jansensan.github.io/color-contrast-matrix/">
+<h3>Color Contrast Matrix Generator</h3>
+<p>Compare multiple colors at once and review contrast relationships across a complete color palette.</p>
+</a>
+<a class="resource-card is-dark" href="https://color.adobe.com/create/color-accessibility">
+<h3>Color Blindness Emulator</h3>
+<p>Simulate common types of color blindness and evaluate whether a color palette remains distinguishable.</p>
+</a>
+</div>
+</section>
+<section aria-labelledby="support-heading" class="tools-support">
+<div class="section-heading"><h2 id="support-heading">Need accessibility help?</h2></div>
+<p>Contact the accessibility team for guidance, consultation, or assistance.</p>
+<div class="quick-links"><a class="quick-link" href="support.html">Get accessibility support →</a></div>
+</section>
 </main>
-
-<footer class="site-footer">
-  <div class="footer-inner">
-    <p>&copy; UCLA — Digital Accessibility</p>
-    <nav class="footer-nav" aria-label="Footer navigation">
-      <ul>
-        <li><a href="accessibility.html">Accessibility</a></li>
-        <li><a href="privacy.html">Privacy</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </div>
+<!-- =======================================================
+       FOOTER
+       ======================================================= -->
+<footer>
+<div class="footer-inner">
+<p>
+        © UCLA — Digital Accessibility
+      </p>
+<a class="footer-link" href="accessibility.html">
+        Accessibility statement
+      </a>
+<a class="footer-link" href="privacy.html">Privacy</a><a class="footer-link" href="contact.html">Contact</a></div>
 </footer>
-
-<script src="search.js" defer></script>
+<script defer="" src="search.js"></script>
 </body>
 </html>
