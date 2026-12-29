@@ -369,3 +369,24 @@ main{width:min(calc(100% - 48px),var(--max-width));margin:0 auto;padding:52px 0 
     max-width: 320px;
   }
 }
+
+/* Consistent breadcrumb navigation on desktop and mobile */
+.hero .breadcrumbs, .page-hero .breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: flex-start;
+  gap: .35rem;
+  font-size: 1rem;
+  line-height: 1.5;
+  margin: 0 0 .75rem;
+  padding: 0;
+  text-align: left;
+  border: 0;
+}
+.hero .breadcrumbs, .hero .breadcrumbs a { color: #003B5C; }
+.page-hero .breadcrumbs, .page-hero .breadcrumbs a { color: #FFFFFF; }
+.breadcrumbs a { text-decoration: underline; text-underline-offset: 3px; }
+.hero .breadcrumbs a:focus-visible { outline: 3px solid #005587; outline-offset: 3px; }
+.page-hero .breadcrumbs a:focus-visible { outline: 3px solid #FFB81C; outline-offset: 3px; }
+.breadcrumbs [aria-current="page"] { font-weight: 500; }
