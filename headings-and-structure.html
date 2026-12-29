@@ -126,7 +126,7 @@
 <article class="lesson-body">
 <section id="intro"><h2>Introduction</h2><p>Use real heading styles to organize content.</p><p>Headings form an outline of a page. HTML provides six heading levels, H1 through H6. Typically, H1 identifies the page topic; lower levels organize sections and subsections. Use concise, descriptive headings and nest subsections without jumping levels.</p></section>
 <section id="why"><h2>Why it matters</h2><p>Headings let readers scan and navigate by section.</p><ul><li>Screen reader users can navigate between headings or review a heading list.</li><li>Readers with low vision can scan prominent headings before magnifying text.</li><li>People with reading or cognitive disabilities benefit from clearly organized topics.</li></ul></section>
-<section id="steps"><h2>How to do it</h2><ol><li>Identify the main title.</li><li>Apply heading styles in logical order.</li><li>Check the heading outline.</li></ol>
+<section id="steps"><h2>How to do it</h2><ol><li>Identify the main title.</li><li>Apply heading styles in logical order from h1 to h6, without skipping levels.</li><li>Using headings multiple times is allowed.</li><li>Check the heading outline in your application.</li></ol>
 <div class="heading-instructions">
 <h3>Apply and check headings in your application</h3>
 <p>The following simplified interface illustrations show where to find heading controls. They are not actual application screenshots; menus may vary by version.</p>
@@ -148,7 +148,7 @@
 <figure class="lesson-media">
 <h4>4. Bruin Learn — Rich Content Editor</h4>
 <div aria-hidden="true" class="interface-example"><div class="interface-bar">Rich Content Editor</div><div class="interface-controls"><span>Paragraph ▾</span><span><b>B</b></span><span><i>I</i></span></div><div class="interface-menu"><div>Paragraph</div><div class="selected-style">Heading 2</div><div>Heading 3</div><div>Heading 4</div></div></div>
-<figcaption>In the Rich Content Editor, select the text and open the paragraph formatting menu. Start course page sections with Heading 2 when the page title already serves as Heading 1, then use Heading 3 for subsections.</figcaption>
+<figcaption><p>In the Rich Content Editor, select the text and open the paragraph formatting menu.</p><p>Note: Unlike other applications, start with h2 since Bruin Learn automatically assigns h1 to the page title.</p></figcaption>
 </figure>
 </div>
 </section>
@@ -181,8 +181,30 @@
 <h3>How the HTML differs</h3>
 <div class="examples heading-code"><div><h4>Before</h4><pre><code>&lt;p&gt;Weekly modules&lt;/p&gt;</code></pre></div><div><h4>After</h4><pre><code>&lt;h2&gt;Weekly modules&lt;/h2&gt;</code></pre></div></div>
 </section>
-<section class="lesson-media" id="video"><h2>Watch and learn</h2><div class="media-placeholder">Optional video space</div><p>Video and transcript coming soon.</p></section>
-<section class="lesson-check" id="checklist"><h2>Quick checklist</h2><ul><li>Identify the main title.</li><li>Apply heading styles in logical order.</li><li>Check the heading outline.</li></ul><ul><li>Headings exist and begin at H1.</li><li>Subsections follow a logical hierarchy.</li><li>No empty headings appear.</li><li>Visual headings have semantic heading markup.</li><li>Each heading describes its section.</li></ul><p>These checks are a starting point, not a complete accessibility evaluation.</p></section>
+
+<section class="lesson-media" id="video">
+
+  <h2>Watch and learn</h2>
+
+  <div class="video-container">
+    <iframe
+      src="https://www.youtube-nocookie.com/embed/rWnVsU8VYy4"
+      title="Instructional accessibility video"
+      allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen
+      loading="lazy">
+    </iframe>
+  </div>
+
+  <p>
+    <a href="https://youtu.be/rWnVsU8VYy4">
+      Watch this video on YouTube
+    </a>
+  </p>
+
+</section>
+
+<section class="lesson-check" id="checklist"><h2>Quick checklist</h2><ul><li>Map out your document structure.</li><li>Apply heading styles in logical order starting with h1, ending with h6, and not skipping levels.</li><li>Check the heading outline in your application.</li><li>Visual headings have semantic heading markup.</li><li>Each heading describes its section.</li></ul><p>These checks are a starting point, not a complete accessibility evaluation.</p></section>
 <section id="references"><h2>Resources</h2><p><a href="https://www.w3.org/WAI/tutorials/page-structure/headings/">W3C guidance: Headings and structure</a></p><p><a href="https://www.w3.org/WAI/test-evaluate/easy-checks/headings/">W3C WAI: Headings – Easy Checks (draft update)</a></p><p>Additional guidance adapted from W3C Web Accessibility Initiative (WAI), Headings – Easy Checks, updated 19 March 2024.</p></section>
 <nav aria-label="Tutorial navigation" class="lesson-bottom"><a href="techniques.html">← All tutorials</a><a href="meaningful-links.html">Next tutorial: Writing meaningful links →</a></nav>
 </article></div></main>
