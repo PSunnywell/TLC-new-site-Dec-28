@@ -1,31 +1,119 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Make video and audio accessible with captions, transcripts, descriptions, and usable players."><title>Media | UCLA Digital Accessibility</title><link rel="stylesheet" href="styles.css"></head><body>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Make audio and video accessible with captions, transcripts, audio descriptions and accessible playback controls." name="description"/>
+<title>Creating accessible media | UCLA Digital Accessibility</title>
+<link href="styles.css" rel="stylesheet"/>
+<style>
+.lesson-breadcrumb { margin:0 0 1rem; padding-bottom:1rem; border-bottom:1px solid #2774AE; }
+.lesson-breadcrumb a,.lesson-layout a { color:#005587; }
+#main-content { padding-top:1.5rem; }
+.lesson-layout { display:grid; grid-template-columns:minmax(190px,250px) minmax(0,1fr); gap:2rem; align-items:start; }
+.lesson-toc { background:#fff; border:1px solid #b7c9d6; border-top:4px solid #2774AE; padding:1rem; }
+.lesson-toc h2 { margin-top:0; font-size:1.2rem; color:#003B5C; }
+.lesson-toc ul { padding-left:1.25rem; }
+.lesson-toc li { margin:.5rem 0; }
+.lesson-body { min-width:0; }
+.lesson-body section { margin:0 0 1.5rem; padding:1rem 0; border-bottom:1px solid #b7c9d6; scroll-margin-top:1rem; }
+.lesson-body h2 { color:#003B5C; margin:0 0 .75rem; }
+.lesson-body p { margin:.5rem 0; }
+.lesson-media { margin:1rem 0; padding:1rem; background:#fff; border:1px solid #b7c9d6; }
+.media-placeholder { min-height:100px; display:grid; place-items:center; border:1px dashed #767676; color:#505050; padding:1rem; text-align:center; }
+.lesson-media figcaption { margin-top:.5rem; }
+.examples { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+.examples > div { padding:1rem; border:1px solid #b7c9d6; background:#fff; }
+.examples .preferred { background:#003B5C; color:#fff; }
+.lesson-body .lesson-check { background:#FFF2CC; padding:1rem; border:1px solid #b7c9d6; }
+.lesson-bottom { display:flex; justify-content:space-between; flex-wrap:wrap; gap:1rem; }
+.lesson-layout a:focus-visible,.lesson-breadcrumb a:focus-visible { outline:3px solid #005587; outline-offset:3px; }
+@media(max-width:750px) { .lesson-layout,.examples { grid-template-columns:1fr; } }
+</style><style>.lesson-media img {display:block;max-width:100%;height:auto;margin:0 auto;} .alt-purpose {border-left:4px solid #2774AE;padding:0 1rem;margin:1rem 0;} .alt-note {background:#FFF2CC;color:#262626;padding:1rem;margin:1rem 0;} .examples h3 {color:inherit;margin-top:0;} .lesson-body {overflow-wrap:anywhere;}</style><style> .media-table-wrap {max-width:100%;overflow-x:auto;} .media-requirements {border-collapse:collapse;width:100%;min-width:650px;font-size:.95rem;} .media-requirements caption {text-align:left;font-weight:bold;padding:.5rem 0;} .media-requirements th,.media-requirements td {border:1px solid #b7c9d6;padding:.65rem;text-align:left;vertical-align:top;} .media-requirements thead th {background:#003B5C;color:white;} .media-requirements tbody th {background:#e6f1f8;color:#003B5C;} .media-requirements tbody tr:nth-child(even) td {background:#f5f7fa;} .media-table-wrap:focus-visible {outline:3px solid #005587;outline-offset:3px;} </style></head>
+<body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
-<header class="site-header"><div class="header-inner">
-<a class="site-brand" href="index.html" aria-label="UCLA Digital Accessibility home">
-        <img class="site-brand-logo" src="images/logo_UCLA_blue_boxed.png" alt="UCLA">
-        <span class="site-brand-text">
+<header class="site-header">
+<div class="header-inner">
+<a aria-label="UCLA Digital Accessibility home" class="site-brand" href="index.html">
+<img alt="UCLA" class="site-brand-logo" src="images/logo_UCLA_blue_boxed.png"/>
+<span class="site-brand-text">
           Teaching and Learning Center
           <small>Resources and support</small>
-        </span>
-      </a>
-<nav class="primary-nav" aria-label="Primary navigation"><ul><li><a href="index.html">Home</a></li><li><a href="resources.html">Resources</a></li><li><a href="training.html">Training</a></li><li><a href="support.html">Get Help</a></li></ul></nav>
-</div><div class="site-search-row">
-  <search class="site-search" role="search">
-    <form action="search.html" method="get">
-      <label for="site-search-input">Search the site</label>
-      <input id="site-search-input" name="q" type="search" placeholder="Search the site" autocomplete="off">
-      <button type="submit">Search</button>
-    </form>
-  </search>
+</span>
+</a>
+<nav aria-label="Primary navigation" class="primary-nav">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="tools-and-techniques.html">Tools &amp; Techniques</a></li>
+<li><a href="training.html">Workshops &amp; Classes</a></li>
+<li><a href="policies.html">Policies &amp; Standards</a></li>
+</ul>
+</nav>
+</div>
+<div class="site-search-row">
+<search class="site-search" role="search">
+<form action="search.html" method="get">
+<label for="site-search-input">Search the site</label>
+<input autocomplete="off" id="site-search-input" name="q" placeholder="Search the site" type="search"/>
+<button type="submit">Search</button>
+</form>
+</search>
 </div>
 </header>
-<section class="page-hero" aria-labelledby="page-title"><div class="page-hero-inner"><div class="breadcrumbs"><a href="index.html">Home</a> <span aria-hidden="true">/</span> <span>Media</span></div><span class="eyebrow">Digital Accessibility</span><h1 id="page-title">Media</h1><p>Make video and audio accessible with captions, transcripts, descriptions, and usable players.</p></div></section>
-<main id="main-content"><section class="content-section" aria-labelledby="topics-heading"><div class="section-heading"><h2 id="topics-heading">Explore related resources</h2><p>Choose a topic below. Each entire box is a single keyboard-focusable link.</p></div><div class="topic-grid"><a class="topic-card" href="slide-presentations.html"><h3>Slide Presentations</h3><p>Create slide decks that are readable, navigable, and usable with assistive technology.</p></a>
-<a class="topic-card" href="documents.html"><h3>Documents</h3><p>Prepare accessible Word documents, PDFs, spreadsheets, and other files.</p></a>
-<a class="topic-card" href="bruin-learn.html"><h3>Bruin Learn</h3><p>Build accessible course content, pages, assignments, quizzes, and learning activities in Bruin Learn.</p></a>
-<a class="topic-card" href="media.html"><h3>Media</h3><p>Make video and audio accessible with captions, transcripts, descriptions, and usable players.</p></a>
-<a class="topic-card" href="alt-text.html"><h3>Alt Text</h3><p>Write concise, meaningful alternative text for images, charts, and other visual content.</p></a></div></section><section class="content-section"><div class="support-banner"><div class="support-banner-text"><h2>Need accessibility help?</h2><p>Contact the accessibility team for guidance, consultation, or assistance.</p></div><a class="support-button" href="support.html">Get accessibility support</a></div></section></main>
-<footer class="site-footer"><div class="footer-inner"><p>&copy; UCLA — Digital Accessibility</p><nav class="footer-nav" aria-label="Footer navigation"><ul><li><a href="accessibility.html">Accessibility</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="contact.html">Contact</a></li></ul></nav></div></footer>
-<script src="search.js" defer></script>
-</body></html>
+<!-- =======================================================
+       HERO
+       ======================================================= -->
+<section aria-labelledby="page-title" class="hero">
+<div class="hero-inner" style="padding-bottom: 0.5rem;">
+<span class="eyebrow">
+        Teaching and Learning Center Digital Accessibility
+      </span>
+<br/>
+<h1 id="page-title" style="padding-top: 0.5rem;">Creating accessible media</h1>
+<p style="margin-bottom: 0;">Make audio and video accessible with captions, transcripts, audio descriptions and accessible playback controls.</p>
+</div>
+</section>
+<!-- =======================================================
+       MAIN
+       ======================================================= -->
+<main id="main-content">
+<nav aria-label="Breadcrumb" class="lesson-breadcrumb"><a href="index.html">Home</a> <span aria-hidden="true">/</span> <a href="techniques.html">Techniques</a> <span aria-hidden="true">/</span> <span aria-current="page">Creating accessible media</span></nav>
+<div class="lesson-layout">
+<nav aria-label="On this page" class="lesson-toc"><h2>On this page</h2><ul><li><a href="#intro">Introduction</a></li><li><a href="#requirements">Media accessibility requirements</a></li><li><a href="#captions">Captions</a></li><li><a href="#transcripts">Transcripts</a></li><li><a href="#description">Audio descriptions</a></li><li><a href="#contrast">Color contrast and reading time</a></li><li><a href="#flashing">Flashing content</a></li><li><a href="#player">Accessible media players</a></li><li><a href="#video">Watch and learn</a></li><li><a href="#checklist">Quick checklist</a></li><li><a href="#references">Resources</a></li></ul></nav>
+<article class="lesson-body">
+<section id="intro"><h2>Introduction</h2><p>Accessible media gives students access to the information communicated through audio and video. Plan accessibility before recording and review the finished media before publishing.</p></section>
+<section id="requirements"><h2>Media accessibility requirements</h2><p>Use the following guide to identify the alternatives needed for each media type at WCAG Level AA (including Level A).</p><div aria-label="Media requirements table" class="media-table-wrap" role="region" tabindex="0"><table class="media-requirements"><caption>Captions, transcripts and audio descriptions by media type</caption><thead><tr><th scope="col">Media type</th><th scope="col">WCAG criteria</th><th scope="col">Captions</th><th scope="col">Transcript</th><th scope="col">Audio description</th></tr></thead><tbody>
+<tr><th scope="row">Prerecorded audio (podcast)</th><td>1.2.1</td><td>Not required</td><td>Required</td><td>Not applicable</td></tr>
+<tr><th scope="row">Prerecorded video without audio</th><td>1.2.1</td><td>Not applicable</td><td>Text alternative or equivalent audio track required</td><td>Equivalent audio track is an alternative to text</td></tr>
+<tr><th scope="row">Prerecorded video with audio</th><td>1.2.2, 1.2.3, 1.2.5</td><td>Required</td><td>Highly recommended</td><td>Required when meaningful visuals are not conveyed in existing audio</td></tr>
+<tr><th scope="row">Live audio only</th><td>1.2.9 (AAA)</td><td>Not required at AA</td><td>Not required at AA</td><td>Not applicable</td></tr>
+<tr><th scope="row">Live video without audio</th><td>—</td><td>Not applicable</td><td>Not required</td><td>Highly recommended</td></tr>
+<tr><th scope="row">Live video with audio</th><td>1.2.4</td><td>Required</td><td>Not required</td><td>Not required</td></tr></tbody></table></div><p class="alt-note">For prerecorded synchronized media, a transcript alone does not replace required audio description at Level AA. Review recordings of live events as prerecorded media before publishing them.</p></section>
+<section id="captions"><h2>Captions</h2><p>Captions are synchronized text alternatives for audio in video. Include dialogue, speaker identification when needed, and meaningful non-speech sounds. Automatically generated captions must be manually reviewed and corrected for accuracy.</p><div class="examples"><div class="avoid"><h3>Before</h3><p>Unreviewed automatic captions omit a speaker change and a meaningful sound.</p></div><div class="preferred"><h3>After</h3><p>[Instructor] Listen for the alarm.</p><p>[Alarm sounds]</p><p>Accurate captions convey the dialogue and relevant sound.</p></div></div></section>
+<section id="transcripts"><h2>Transcripts</h2><p>Provide a text alternative for prerecorded audio, such as a podcast. Include spoken content and meaningful sounds. For video, a descriptive transcript can also communicate important visual information. Place the transcript or a clearly labeled link near the player.</p></section>
+<section id="description"><h2>Audio descriptions</h2><p>Audio description narrates meaningful visual elements that are not conveyed by the existing audio. A separate description track may not be needed if the speaker already communicates all essential visual information.</p><h3>Plan descriptions during recording</h3><ul><li>Have speakers state their names before speaking when identification is needed.</li><li>Describe actions concisely in the active, present tense.</li><li>Read meaningful on-screen text, for example by saying “Text reads”.</li><li>Describe meaningful charts, graphs, demonstrations, actions, facial expressions and scene changes. Omit decorative details.</li><li>Fit descriptions naturally within pauses in dialogue.</li></ul><h3>Extended audio descriptions</h3><p>Extended descriptions pause the video while narration plays, unlike standard descriptions that fit within existing pauses. They are addressed by WCAG 1.2.7 (AAA) and can be useful in educational videos, particularly for detailed data visualizations.</p><p>3Play Media is one third-party service that can provide audio descriptions.</p></section>
+<section id="contrast"><h2>Color contrast and reading time</h2><ul><li>Standard text needs a contrast ratio of at least 4.5:1 against the video background.</li><li>Large text (24 CSS pixels or larger, or approximately 18.67 CSS pixels or larger when bold) needs at least 3:1.</li><li>Use a dark backplate (scrim) or video tint when moving backgrounds or lighting changes reduce readability.</li><li>Allow enough reading time; approximately three seconds for a short sentence is a starting point, not a fixed requirement.</li></ul></section>
+<section id="flashing"><h2>Flashing content</h2><p>WCAG 2.3.1 limits flashes to no more than three in any one-second period unless they are below the general flash and red flash thresholds. Avoid flashing content whenever possible because it can trigger seizures or distract viewers.</p></section>
+<section id="player"><h2>Accessible media players</h2><ul><li>Display controls when a keyboard user tabs into the player.</li><li>Make all controls keyboard operable.</li><li>Provide a visible focus indicator.</li><li>Do not autoplay.</li><li>Keep the audio description control, when applicable, readily available alongside primary playback controls.</li><li>Give all controls accessible labels that screen readers can announce.</li></ul></section>
+<section class="lesson-media" id="video"><h2>Watch and learn</h2><div class="media-placeholder">Instructional video space</div><p>Video and transcript coming soon.</p></section>
+<section class="lesson-check" id="checklist"><h2>Quick checklist</h2><ul><li>Identify the media type and required alternatives.</li><li>Review and correct captions.</li><li>Provide transcripts and audio descriptions as appropriate.</li><li>Check text contrast and reading time.</li><li>Avoid flashing content.</li><li>Test playback controls with a keyboard and screen reader.</li><li>Confirm autoplay is disabled.</li></ul></section>
+<section id="references"><h2>Resources</h2><p>Source: UCLA Teaching and Learning Center, <cite>Media Accessibility Review Checklist</cite>, November 2026.</p><p><a href="https://www.w3.org/WAI/media/av/">W3C WAI: Making Audio and Video Media Accessible</a></p><p><a href="https://www.w3.org/TR/WCAG22/#time-based-media">WCAG 2.2: Time-based media</a></p></section>
+<nav aria-label="Tutorial navigation" class="lesson-bottom"><a href="techniques.html">← All tutorials</a><a href="keyboard-accessibility.html">Next tutorial: Keyboard accessibility →</a></nav>
+</article></div></main>
+<!-- =======================================================
+       FOOTER
+       ======================================================= -->
+<footer>
+<div class="footer-inner">
+<p>
+        © UCLA — Digital Accessibility
+      </p>
+<a class="footer-link" href="accessibility.html">
+        Accessibility statement
+      </a>
+</div>
+</footer>
+<script defer="" src="search.js"></script>
+</body>
+</html>
