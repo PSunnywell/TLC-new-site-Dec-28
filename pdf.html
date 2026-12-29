@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Create accessible PDFs and verify their structure using Adobe Acrobat Pro." name="description"/>
+<title>Create or remediate a PDF | UCLA Digital Accessibility</title>
+<link href="styles.css" rel="stylesheet"/>
+<style>
+.lesson-breadcrumb { margin:0 0 1rem; padding-bottom:1rem; border-bottom:1px solid #2774AE; }
+.lesson-breadcrumb a,.lesson-layout a { color:#005587; }
+#main-content { padding-top:1.5rem; }
+.lesson-layout { display:grid; grid-template-columns:minmax(190px,250px) minmax(0,1fr); gap:2rem; align-items:start; }
+.lesson-toc { background:#fff; border:1px solid #b7c9d6; border-top:4px solid #2774AE; padding:1rem; }
+.lesson-toc h2 { margin-top:0; font-size:1.2rem; color:#003B5C; }
+.lesson-toc ul { padding-left:1.25rem; }
+.lesson-toc li { margin:.5rem 0; }
+.lesson-body { min-width:0; }
+.lesson-body section { margin:0 0 1.5rem; padding:1rem 0; border-bottom:1px solid #b7c9d6; scroll-margin-top:1rem; }
+.lesson-body h2 { color:#003B5C; margin:0 0 .75rem; }
+.lesson-body p { margin:.5rem 0; }
+.lesson-media { margin:1rem 0; padding:1rem; background:#fff; border:1px solid #b7c9d6; }
+.media-placeholder { min-height:100px; display:grid; place-items:center; border:1px dashed #767676; color:#505050; padding:1rem; text-align:center; }
+.lesson-media figcaption { margin-top:.5rem; }
+.examples { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+.examples > div { padding:1rem; border:1px solid #b7c9d6; background:#fff; }
+.examples .preferred { background:#003B5C; color:#fff; }
+.lesson-body .lesson-check { background:#FFF2CC; padding:1rem; border:1px solid #b7c9d6; }
+.lesson-bottom { display:flex; justify-content:space-between; flex-wrap:wrap; gap:1rem; }
+.lesson-layout a:focus-visible,.lesson-breadcrumb a:focus-visible { outline:3px solid #005587; outline-offset:3px; }
+@media(max-width:750px) { .lesson-layout,.examples { grid-template-columns:1fr; } }
+</style><style> .hero-inner > p{color:#222}.lesson-body{overflow-wrap:anywhere}.pdf-step{margin:1.5rem 0;padding:1rem;background:#fff;border:1px solid #b7c9d6;border-left:4px solid #2774AE}.pdf-step h3{color:#003B5C;margin:0 0 .6rem}.pdf-path{background:#003B5C;color:#fff;padding:.65rem .8rem;font-weight:bold;margin:.6rem 0}.pdf-note{background:#FFF2CC;color:#222;padding:1rem;margin:1rem 0}.pdf-tags{border-collapse:collapse;width:100%;background:white}.pdf-tags th,.pdf-tags td{border:1px solid #b7c9d6;padding:.6rem;text-align:left;vertical-align:top}.pdf-tags thead th{background:#003B5C;color:white}.pdf-tags tbody th{color:#003B5C;background:#f5f7fa}.examples > div{min-width:0}.examples h3{color:inherit;margin-top:0}.tag-tree{background:white;color:#222;padding:.8rem;white-space:pre-wrap;overflow-wrap:anywhere;border:1px solid #b7c9d6;font-size:.9rem}.lesson-body a{text-decoration:underline}</style></head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+<div class="header-inner">
+<a aria-label="UCLA Digital Accessibility home" class="site-brand" href="index.html">
+<img alt="UCLA" class="site-brand-logo" src="images/logo_UCLA_blue_boxed.png"/>
+<span class="site-brand-text">
+          Teaching and Learning Center
+          <small>Resources and support</small>
+</span>
+</a>
+<nav aria-label="Primary navigation" class="primary-nav">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="tools-and-techniques.html">Tools &amp; Techniques</a></li>
+<li><a href="training.html">Workshops &amp; Classes</a></li>
+<li><a href="policies.html">Policies &amp; Standards</a></li>
+</ul>
+</nav>
+</div>
+<div class="site-search-row">
+<search class="site-search" role="search">
+<form action="search.html" method="get">
+<label for="site-search-input">Search the site</label>
+<input autocomplete="off" id="site-search-input" name="q" placeholder="Search the site" type="search"/>
+<button type="submit">Search</button>
+</form>
+</search>
+</div>
+</header>
+<!-- =======================================================
+       HERO
+       ======================================================= -->
+<section aria-labelledby="page-title" class="hero">
+<div class="hero-inner" style="padding-bottom: 0.5rem;"><nav aria-label="Breadcrumb" class="breadcrumbs"><a href="index.html">Home</a> <span aria-hidden="true">/</span> <a href="tools-and-techniques.html">Tools &amp; Techniques</a> <span aria-hidden="true">/</span> <a href="techniques.html">Techniques</a> <span aria-hidden="true">/</span> <span aria-current="page">Create or remediate a PDF</span></nav>
+<span class="eyebrow">Teaching and Learning Center Digital Accessibility</span>
+<br/>
+<h1 id="page-title" style="padding-top: 0.5rem;">Create or remediate a PDF</h1>
+<p style="margin-bottom: 0;">Create accessible PDFs and verify their structure using Adobe Acrobat Pro.</p>
+</div>
+</section>
+<!-- =======================================================
+       MAIN
+       ======================================================= -->
+<main id="main-content" tabindex="-1">
+<div class="lesson-layout">
+<nav aria-label="On this page" class="lesson-toc"><h2>On this page</h2><ul><li><a href="#intro">Introduction</a></li><li><a href="#why">Why it matters</a></li><li><a href="#steps">How to do it</a></li><li><a href="#examples">Examples</a></li><li><a href="#video">Watch and learn</a></li><li><a href="#checklist">Quick checklist</a></li><li><a href="#references">Resources</a></li></ul></nav>
+<article class="lesson-body"><section id="intro" tabindex="-1"><h2>Introduction</h2><p>PDFs preserve formatting across devices and operating systems and are often published on the web. They are less readily edited than source documents. An accessible PDF needs meaningful structure, readable content and appropriate alternatives for visual information.</p><p>PDF tags identify paragraphs, headings, lists, figures and tables so assistive technology can interpret the document. This workflow combines Adobe Acrobat Pro tools with essential manual verification.</p></section>
+<section id="why" tabindex="-1"><h2>Why it matters</h2><p>A PDF may look perfectly organized while its underlying structure is missing or incorrect. Screen reader users need meaningful tags and logical reading order; scanned pages also need recognizable text. Automated checks alone cannot establish accessibility or compliance.</p></section>
+<section id="steps" tabindex="-1"><h2>How to do it</h2><p>Follow the steps below in Adobe Acrobat Pro. Menu paths separated by &gt; indicate successive selections, not interactive controls. Names and availability may vary by Acrobat version and operating system.</p>
+<div class="pdf-step"><h3>1. Prepare the source document</h3><p>Start with an accessible Word or Google Docs document. Fix issues in the source whenever possible, then export a tagged PDF. Word often provides useful tagged PDF export options; avoid Print to PDF when it removes structure.</p><ul><li>Show formatting marks and replace extra paragraph returns used for spacing with paragraph formatting.</li><li>Keep essential information in the body rather than relying on headers and footers. Place meaningful logos in the body and verify their reading order and alternative text.</li><li>If using Wrap Text &gt; Top and Bottom for a logo, check its anchor and reading order; inline placement can be simpler.</li></ul><p>Review <a href="headings-and-structure.html">Headings and structure</a>, <a href="readable.html">Easy to Read Content</a> and <a href="tables.html">Accessible tables</a> before exporting.</p></div>
+<div class="pdf-step"><h3>2. Organize Acrobat tools</h3><div class="pdf-path">All tools &gt; Prepare for accessibility / Scan &amp; OCR / Use guided actions</div><p>Move these frequently used tools toward the top of the All tools panel if your version supports rearranging them. Right-click an empty area of the right navigation pane and enable Accessibility Tags, Content and Order.</p></div>
+<div class="pdf-step"><h3>3. Identify and recognize scanned text</h3><p>Try selecting individual words. If the entire page behaves like an image or Acrobat displays a scanned-document banner, the PDF may need optical character recognition (OCR).</p><div class="pdf-path">All tools &gt; Scan &amp; OCR &gt; Enhance scanned file &gt; Recognize Text &gt; Enhance</div><div class="pdf-path">Scan &amp; OCR &gt; Recognize Text &gt; In this file &gt; Select language &gt; Recognize Text</div><p>Use the recognition workflow appropriate to your file; if enhancement already recognizes text, repeating OCR may be unnecessary. Review recognition errors, especially names, equations and numbers. OCR does not create a complete accessible tag structure.</p></div>
+<div class="pdf-step"><h3>4. Check tags and document properties</h3><div class="pdf-path">Menu &gt; Document Properties &gt; Description &gt; Tagged PDF</div><ul><li>Enter a descriptive document title in the Title field.</li><li>Security: confirm Content Copying for Accessibility is allowed.</li><li>Initial View &gt; Show: choose Document Title.</li><li>Advanced &gt; Reading Options &gt; Language: select the primary document language.</li></ul><p>If already tagged, preserve the existing structure and proceed to manual tag review. Otherwise, configure tagging preferences and tag the PDF.</p></div>
+<div class="pdf-step"><h3>5. Configure preferences for auto-tagging</h3><div class="pdf-path">Menu &gt; Preferences &gt; Accessibility</div><p>Where available, enable cloud-based auto-tagging for accessibility, use document structure for tab order when no explicit tab order is specified, and enable assistive technology support.</p><p>The supplied workflow notes cloud auto-tagging limits of under 100 MB and fewer than 200 pages (100 for scanned documents). Verify current limits and institutional approval before sending sensitive documents to a cloud service.</p></div>
+<div class="pdf-step"><h3>6. Tag the PDF and inspect the tag tree</h3><div class="pdf-path">All tools &gt; Prepare for accessibility &gt; Automatically tag PDF</div><p>Use auto-tagging for untagged documents, not as a routine replacement for existing correct tags. Open the Accessibility Tags pane on the right. Expand the tree using its disclosure controls (Shift + 8 may expand all tags in some versions).</p><table class="pdf-tags"><thead><tr><th scope="col">Tag</th><th scope="col">Purpose</th></tr></thead><tbody>
+<tr><th scope="row"><code>&lt;Document&gt;</code></th><td>Root structure containing document content.</td></tr><tr><th scope="row"><code>&lt;H1&gt;–&lt;H6&gt;</code></th><td>Headings in logical hierarchy. Use H1 for the main title in a typical document, not for a logo.</td></tr><tr><th scope="row"><code>&lt;P&gt;</code></th><td>Paragraph text.</td></tr><tr><th scope="row"><code>&lt;Figure&gt;</code></th><td>Meaningful image with an appropriate text alternative.</td></tr><tr><th scope="row"><code>&lt;Table&gt;, &lt;TR&gt;, &lt;TH&gt;, &lt;TD&gt;</code></th><td>Table, row, header cell and data cell.</td></tr><tr><th scope="row"><code>&lt;L&gt;, &lt;LI&gt;, &lt;Lbl&gt;, &lt;LBody&gt;</code></th><td>List, list item, label and item body. Nest a sublist within its parent item body.</td></tr><tr><th scope="row"><code>&lt;Span&gt;</code></th><td>Inline structure, for example a language change. Preserve meaningful properties when simplifying redundant spans.</td></tr><tr><th scope="row">Artifact</th><td>Decorative or non-content material excluded from the logical structure; not an ordinary structure tag.</td></tr></tbody></table>
+<p>To change a tag, right-click it in the Tags pane &gt; Properties &gt; Type. Select multiple tags using the selection controls supported by your version (Shift for ranges or Ctrl for individual items on Windows). Check the content and properties before bulk editing. Move content out of redundant spans before deleting them; preserve language changes and other meaningful attributes.</p><p>For decorative elements, use the Content pane &gt; right-click the item &gt; Create Artifact, selecting an appropriate artifact type such as Layout. Verify that meaningful content is not removed.</p></div>
+<div class="pdf-step"><h3>7. Run the Accessibility Checker</h3><div class="pdf-path">All tools &gt; Prepare for accessibility &gt; Check for accessibility &gt; Start Checking</div><p>Select the relevant checks (all for a comprehensive review). Expand the results, investigate each issue and fix it. Do not mark an item as passed until you have verified it manually.</p></div>
+<div class="pdf-step"><h3>8. Perform manual checks</h3><h4>Tag structure and reading order</h4><p>Review the entire tag tree even if the checker reports that tags pass. Confirm correct heading levels, lists, tables and figures. The tag tree determines logical reading order for tagged PDF assistive technology; the Order pane is also useful for inspecting page regions but is not a substitute for checking the tags. Reorder tags carefully and test the result.</p><h4>Color contrast</h4><p>Use a contrast checker to measure foreground and background colors. Normal text needs at least 4.5:1; large text (18 pt or 14 pt bold, or larger) needs at least 3:1. The <a href="https://webaim.org/resources/contrastchecker/bookmarklet">WebAIM bookmarklet</a> is intended for web content; for PDF colors use a checker that accepts sampled color values. See <a href="color-contrast.html">Color contrast</a>.</p><h4>Alternative text</h4><div class="pdf-path">Accessibility Tags &gt; Right-click Figure &gt; Properties &gt; Alternate Text</div><p>Describe the meaning of informative images. For decorative images, use Change to Artifact where available or the Content pane artifact workflow. Choose an appropriate artifact type (for example Layout or Page as applicable); do not assign attachment sides unless needed. See <a href="alt-text.html">Writing alternative text</a>.</p><h4>Keyboard and assistive technology</h4><p>Check links, form controls, tab order and screen reader reading order. Verify that the document remains usable when magnified.</p></div>
+<div class="pdf-step"><h3>9. Review the accessibility report</h3><div class="pdf-path">Accessibility Checker &gt; More options (…) &gt; Show Report</div><p>After manually verifying issues, mark them as passed where appropriate. Save the corrected PDF and report. To reopen the report, use Prepare for accessibility &gt; Open accessibility report where available. A passing report is not proof of full accessibility.</p></div>
+<div class="pdf-step"><h3>Adding accessible forms and checkboxes</h3><div class="pdf-path">All tools &gt; Prepare a form &gt; Select a file &gt; Automatically detect form fields &gt; Create form</div><p>Check that all fields are present and correctly tagged. Add missing fields using the form component tools, including Checkbox for interactive checkboxes. Position each field and use Preview to test it.</p><div class="pdf-path">Fields panel &gt; Right-click field &gt; Properties &gt; General &gt; Tooltip</div><p>Give each field a descriptive tooltip identifying what the user needs to enter or select. Check required fields, keyboard operation, tab order and field states.</p><div class="pdf-path">Accessibility Tags &gt; More options (…) &gt; Find &gt; Unmarked annotations &gt; Search Document &gt; Find</div><p>Inspect missing annotations and tag form fields appropriately, including their object references. Remove only genuinely unnecessary fields. Verify the tag tree and test the form again.</p></div>
+<div class="pdf-step"><h3>Checking and repairing tables</h3><p>Create accessible tables in the source document whenever possible.</p><div class="pdf-path">All tools &gt; Prepare for accessibility &gt; Fix reading order &gt; Right-click table &gt; Table Editor</div><p>Inspect TH and TD cells. Right-click a cell &gt; Table Cell Properties &gt; Header Cell or Data Cell. For headers, choose Column scope for a header describing cells below it, or Row scope for a header describing cells across its row. Complex tables may require explicit header associations.</p><p>If text is missing, use All tools &gt; Edit a PDF &gt; Text under Add content, then verify the new content is tagged and ordered correctly.</p></div></section>
+<section id="examples" tabindex="-1"><h2>Before and after</h2><p>These simplified tag trees illustrate the same course document. The difference is the underlying structure, not the visual formatting.</p><div class="examples"><div class="avoid"><h3>Instead of this</h3><pre class="tag-tree">&lt;Document&gt;
+  &lt;P&gt; Course overview
+  &lt;P&gt; Weekly tasks
+  &lt;P&gt; • Read chapter
+  &lt;P&gt; • Review slides</pre><p>Headings and list items are tagged as ordinary paragraphs, so their structure is not conveyed.</p></div><div class="preferred"><h3>Try this</h3><pre class="tag-tree">&lt;Document&gt;
+  &lt;H1&gt; Course overview
+  &lt;H2&gt; Weekly tasks
+  &lt;L&gt;
+    &lt;LI&gt;
+      &lt;Lbl&gt; •
+      &lt;LBody&gt; Read chapter
+    &lt;LI&gt;
+      &lt;Lbl&gt; •
+      &lt;LBody&gt; Review slides</pre><p>Correct heading and list tags communicate the organization to assistive technology.</p></div></div><figure class="lesson-media"><h3>Nested list structure</h3><pre class="tag-tree">&lt;L&gt;
+  &lt;LI&gt;
+    &lt;Lbl&gt; •
+    &lt;LBody&gt; Prepare for class
+      &lt;L&gt;
+        &lt;LI&gt;
+          &lt;Lbl&gt; •
+          &lt;LBody&gt; Read chapter
+        &lt;LI&gt;
+          &lt;Lbl&gt; •
+          &lt;LBody&gt; Review slides</pre><figcaption>A nested list belongs within the parent list item's body. These are instructional text diagrams, not actual Acrobat screenshots.</figcaption></figure></section>
+<section class="lesson-media" id="video" tabindex="-1"><h2>Watch and learn</h2><div class="media-placeholder">Instructional video space</div><p>Video and transcript coming soon.</p></section>
+<section class="lesson-check" id="checklist" tabindex="-1"><h2>Quick checklist</h2><ul><li>Prepare an accessible source document and export with tags.</li><li>Recognize and verify scanned text.</li><li>Check document title, language and security settings.</li><li>Inspect existing tags before auto-tagging; verify the entire tag tree.</li><li>Run automated checks and manually verify reading order, contrast and alternative text.</li><li>Check tables, form labels and keyboard navigation.</li><li>Save the corrected document and accessibility report.</li></ul></section>
+<section id="references" tabindex="-1"><h2>Resources</h2><ul><li><a href="https://helpx.adobe.com/acrobat/using/create-verify-pdf-accessibility.html">Adobe: Create and verify PDF accessibility</a></li><li><a href="https://www.w3.org/WAI/WCAG22/Techniques/#pdf">W3C: PDF accessibility techniques</a></li><li><a href="tables.html">Accessible tables</a></li><li><a href="alt-text.html">Writing alternative text</a></li></ul></section><nav aria-label="Tutorial navigation" class="lesson-bottom"><a href="techniques.html">← All tutorials</a></nav></article></div></main>
+<!-- =======================================================
+       FOOTER
+       ======================================================= -->
+<footer>
+<div class="footer-inner">
+<p>
+        © UCLA — Digital Accessibility
+      </p>
+<a class="footer-link" href="accessibility.html">
+        Accessibility statement
+      </a>
+</div>
+</footer>
+<script defer="" src="search.js"></script>
+</body>
+</html>
