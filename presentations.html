@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Design, test and share slide presentations that all students can use." name="description"/>
+<title>Create accessible slide presentations | UCLA Digital Accessibility</title>
+<link href="styles.css" rel="stylesheet"/>
+<style>
+.lesson-breadcrumb { margin:0 0 1rem; padding-bottom:1rem; border-bottom:1px solid #2774AE; }
+.lesson-breadcrumb a,.lesson-layout a { color:#005587; }
+#main-content { padding-top:1.5rem; }
+.lesson-layout { display:grid; grid-template-columns:minmax(190px,250px) minmax(0,1fr); gap:2rem; align-items:start; }
+.lesson-toc { background:#fff; border:1px solid #b7c9d6; border-top:4px solid #2774AE; padding:1rem; }
+.lesson-toc h2 { margin-top:0; font-size:1.2rem; color:#003B5C; }
+.lesson-toc ul { padding-left:1.25rem; }
+.lesson-toc li { margin:.5rem 0; }
+.lesson-body { min-width:0; }
+.lesson-body section { margin:0 0 1.5rem; padding:1rem 0; border-bottom:1px solid #b7c9d6; scroll-margin-top:1rem; }
+.lesson-body h2 { color:#003B5C; margin:0 0 .75rem; }
+.lesson-body p { margin:.5rem 0; }
+.lesson-media { margin:1rem 0; padding:1rem; background:#fff; border:1px solid #b7c9d6; }
+.media-placeholder { min-height:100px; display:grid; place-items:center; border:1px dashed #767676; color:#505050; padding:1rem; text-align:center; }
+.lesson-media figcaption { margin-top:.5rem; }
+.examples { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+.examples > div { padding:1rem; border:1px solid #b7c9d6; background:#fff; }
+.examples .preferred { background:#003B5C; color:#fff; }
+.lesson-body .lesson-check { background:#FFF2CC; padding:1rem; border:1px solid #b7c9d6; }
+.lesson-bottom { display:flex; justify-content:space-between; flex-wrap:wrap; gap:1rem; }
+.lesson-layout a:focus-visible,.lesson-breadcrumb a:focus-visible { outline:3px solid #005587; outline-offset:3px; }
+@media(max-width:750px) { .lesson-layout,.examples { grid-template-columns:1fr; } }
+</style><style> .hero-inner > p{color:#222}.examples > div{min-width:0}.slide-comparison h3{color:inherit;margin-top:0}.slide-preview{background:white;color:#222;padding:1rem;min-height:12rem;overflow-wrap:anywhere}.slide-preview.poor{font-family:Georgia,serif;color:#999;font-size:.75rem}.slide-preview.good{font-size:1rem}.slide-heading{font-size:1.3rem;font-weight:bold;color:#003B5C}.slide-preview ul{padding-left:1.3rem}.lesson-body{overflow-wrap:anywhere}</style></head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+<div class="header-inner">
+<a aria-label="UCLA Digital Accessibility home" class="site-brand" href="index.html">
+<img alt="UCLA" class="site-brand-logo" src="images/logo_UCLA_blue_boxed.png"/>
+<span class="site-brand-text">
+          Teaching and Learning Center
+          <small>Resources and support</small>
+</span>
+</a>
+<nav aria-label="Primary navigation" class="primary-nav">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="tools-and-techniques.html">Tools &amp; Techniques</a></li>
+<li><a href="training.html">Workshops &amp; Classes</a></li>
+<li><a href="policies.html">Policies &amp; Standards</a></li>
+</ul>
+</nav>
+</div>
+<div class="site-search-row">
+<search class="site-search" role="search">
+<form action="search.html" method="get">
+<label for="site-search-input">Search the site</label>
+<input autocomplete="off" id="site-search-input" name="q" placeholder="Search the site" type="search"/>
+<button type="submit">Search</button>
+</form>
+</search>
+</div>
+</header>
+<!-- =======================================================
+       HERO
+       ======================================================= -->
+<section aria-labelledby="page-title" class="hero">
+<div class="hero-inner" style="padding-bottom: 0.5rem;"><nav aria-label="Breadcrumb" class="breadcrumbs"><a href="index.html">Home</a> <span aria-hidden="true">/</span> <a href="tools-and-techniques.html">Tools &amp; Techniques</a> <span aria-hidden="true">/</span> <a href="techniques.html">Techniques</a> <span aria-hidden="true">/</span> <span aria-current="page">Create presentations everyone can use.</span></nav>
+<span class="eyebrow">Teaching and Learning Center Digital Accessibility</span>
+<br/>
+<h1 id="page-title" style="padding-top: 0.5rem;">Create presentations everyone can use.</h1>
+<p style="margin-bottom: 0;">Design, test and share slide presentations that all students can use.</p>
+</div>
+</section>
+<!-- =======================================================
+       MAIN
+       ======================================================= -->
+<main id="main-content" tabindex="-1">
+<div class="lesson-layout">
+<nav aria-label="On this page" class="lesson-toc"><h2>On this page</h2><ul><li><a href="#intro">Introduction</a></li><li><a href="#why">Why it matters</a></li><li><a href="#steps">How to do it</a></li><li><a href="#examples">Examples</a></li><li><a href="#video">Watch and learn</a></li><li><a href="#checklist">Quick checklist</a></li><li><a href="#references">Resources</a></li></ul></nav>
+<article class="lesson-body"><section id="intro" tabindex="-1"><h2>Introduction</h2><p>Presentation slides organize lectures, explain concepts, present images and data, and provide materials students can review outside class. Build accessibility into your normal slide creation workflow in Microsoft PowerPoint and Google Slides rather than treating it as a final repair.</p></section>
+<section id="why" tabindex="-1"><h2>Why it matters</h2>
+<p></p>
+<p class="isSelectedEnd"><span>Accessible slide presentations are designed so that students can obtain the information they need regardless of how they access the presentation.</span></p>
+<p class="isSelectedEnd"><span>Some students may view slides on a large classroom screen. Others may enlarge them on a laptop or mobile device. A student who is blind or has low vision may use a screen reader or magnification software. Other students may have difficulty distinguishing particular colors, reading small text, processing densely presented information, or interacting with content that requires a mouse.</span></p>
+<p class="isSelectedEnd"><span>Accessible slide design helps remove these barriers.</span></p>
+<p class="isSelectedEnd"><span>It can also improve the presentation for everyone. Clear organization, readable text, sufficient white space, meaningful headings, and thoughtfully designed visuals make information easier to understand and follow.</span></p>
+<p><span>Accessibility is therefore not simply an extra step at the end of the design process. It is part of good presentation design.</span></p>
+</section>
+<section id="steps" tabindex="-1"><h2>How to do it</h2>
+<h3>Start with an accessible layout</h3><p>Use built-in slide layouts and placeholders to establish structure. Give every slide a unique, descriptive title (for example, “Survey results: student preferences” rather than “Results”). Keep objects from overlapping and avoid placing essential information only in headers or footers. Use built-in lists, tables and other layout features rather than recreating them manually.</p><p>Aim for roughly five to seven lines of text when appropriate, with sufficient white space. Use paragraph spacing rather than repeated blank paragraphs.</p>
+<h3>Use readable fonts and text</h3><p>Choose clear fonts such as Arial, Verdana or Calibri. As design recommendations, aim for at least 30-point slide titles and 24-point body text. Limit all caps, italics and underlining; reserve underlining for links. Divide content across slides instead of shrinking it. See <a href="readable.html">Easy to Read Content</a>.</p>
+<h3>Use sufficient color contrast</h3><p>Check text and essential graphics against relevant backgrounds and adjacent colors. Pair color with labels, patterns, shapes or symbols. Use the <a href="https://webaim.org/resources/contrastchecker/bookmarklet">WebAIM Color Contrast Checker bookmarklet</a> for web-based checks, and see <a href="color-contrast.html">Color contrast</a> for ratios and tools.</p>
+<h3>Describe images and write meaningful links</h3><p>Provide meaningful alternative text for informative images, mark decorative images appropriately, and provide long descriptions for complex visuals when needed. Use descriptive link text that communicates the destination or action. See <a href="alt-text.html">Writing alternative text</a> and <a href="links.html">Writing meaningful links</a>.</p>
+<h3>Check reading order</h3><p>Check that the title and content are announced in a logical sequence. In PowerPoint, use Review &gt; Check Accessibility &gt; Reading Order Pane where available. In Google Slides, review the order of objects and test with a screen reader. Visual placement alone does not establish reading order.</p>
+<h3>Use motion intentionally</h3><p>Avoid flashing objects and effects. Use animations and transitions only when they support learning. Use paragraph breaks for separate items and soft line breaks when a single item needs a deliberate line break.</p>
+<h3>Test your presentation</h3><p>Use the keyboard to test interactive content. Run PowerPoint's Accessibility Checker or Grackle for Google Slides if available. Review the findings manually: automated tools cannot determine whether alt text is meaningful, a long description is adequate, a slide is overwhelming, reading order makes sense, or a chart communicates its message clearly.</p>
+<h3>Share slides in an accessible format</h3><p>Provide the accessible original PowerPoint file or Google Slides presentation when possible. Exporting to PDF does not automatically create an accessible PDF; additional remediation and testing may be required.</p></section>
+<section id="examples" tabindex="-1"><h2>Before and after</h2><p>Compare two illustrative slides inspired by the module's challenging-slide examples. The examples are static illustrations, not actual presentation files.</p><div class="examples slide-comparison"><div class="avoid"><h3>Instead of this</h3><div aria-hidden="true" class="slide-preview poor"><p>RESULTS</p><p>Read Chapter 4 and review the lecture slides and bring two questions and complete the reflection by Friday.</p></div><p>Small, low-contrast text, a vague title and dense content make the slide difficult to read.</p></div><div class="preferred"><h3>Try this</h3><div class="slide-preview good"><p class="slide-heading">Week 4: Before class</p><ul><li>Read Chapter 4.</li><li>Review the lecture slides.</li><li>Bring two questions.</li></ul><p>After class: Submit your reflection by Friday.</p></div><p>A descriptive title, readable text and clear grouping make the content easier to follow. Use built-in placeholders and lists in the actual presentation.</p></div></div><p>When reviewing charts, check that the information remains distinguishable in grayscale and with color vision differences. Provide labels or patterns as well as color.</p></section>
+<section class="lesson-media" id="video" tabindex="-1"><h2>Watch and learn</h2><div class="media-placeholder">Instructional video space</div><p>Video and transcript coming soon.</p></section>
+<section class="lesson-check" id="checklist" tabindex="-1"><h2>Quick checklist</h2><ul><li>Use built-in layouts and unique, descriptive slide titles.</li><li>Keep slides uncluttered with readable fonts and sufficient spacing.</li><li>Check contrast and avoid communicating meaning with color alone.</li><li>Provide alt text and long descriptions as appropriate.</li><li>Use meaningful links and check reading order.</li><li>Avoid flashing content and unnecessary motion.</li><li>Test with keyboard and accessibility tools; review results manually.</li><li>Share an accessible final format.</li></ul></section>
+<section id="references" tabindex="-1"><h2>Resources</h2>
+<p></p>
+<ul>
+<li><span><a class="inline_disabled" href="https://support.microsoft.com/en-us/accessibility/powerpoint/make-your-powerpoint-presentations-accessible-to-people-with-disabilities" target="_blank">Microsoft's Make your PowerPoint presentations accessible to people with disabilities</a></span><br/><br/></li>
+<li><span><a class="inline_disabled" href="https://www.section508.gov/create/presentations/" target="_blank">Section 508 PowerPoint 365 Authoring and Testing Guide</a></span></li>
+</ul>
+<p>Adapted from Week 4: Slide Presentations, TLC Course Accessibility Accelerator.</p></section><nav aria-label="Tutorial navigation" class="lesson-bottom"><a href="techniques.html">← All tutorials</a></nav></article></div></main>
+<!-- =======================================================
+       FOOTER
+       ======================================================= -->
+<footer>
+<div class="footer-inner">
+<p>
+        © UCLA — Digital Accessibility
+      </p>
+<a class="footer-link" href="accessibility.html">
+        Accessibility statement
+      </a>
+</div>
+</footer>
+<script defer="" src="search.js"></script>
+</body>
+</html>
