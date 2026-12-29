@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Make course materials comfortable to read, easy to scan, and accessible to everyone." name="description"/>
+<title>Easy to Read Content | UCLA Digital Accessibility</title>
+<link href="styles.css" rel="stylesheet"/>
+<style>
+.lesson-breadcrumb { margin:0 0 1rem; padding-bottom:1rem; border-bottom:1px solid #2774AE; }
+.lesson-breadcrumb a,.lesson-layout a { color:#005587; }
+#main-content { padding-top:1.5rem; }
+.lesson-layout { display:grid; grid-template-columns:minmax(190px,250px) minmax(0,1fr); gap:2rem; align-items:start; }
+.lesson-toc { background:#fff; border:1px solid #b7c9d6; border-top:4px solid #2774AE; padding:1rem; }
+.lesson-toc h2 { margin-top:0; font-size:1.2rem; color:#003B5C; }
+.lesson-toc ul { padding-left:1.25rem; }
+.lesson-toc li { margin:.5rem 0; }
+.lesson-body { min-width:0; }
+.lesson-body section { margin:0 0 1.5rem; padding:1rem 0; border-bottom:1px solid #b7c9d6; scroll-margin-top:1rem; }
+.lesson-body h2 { color:#003B5C; margin:0 0 .75rem; }
+.lesson-body p { margin:.5rem 0; }
+.lesson-media { margin:1rem 0; padding:1rem; background:#fff; border:1px solid #b7c9d6; }
+.media-placeholder { min-height:100px; display:grid; place-items:center; border:1px dashed #767676; color:#505050; padding:1rem; text-align:center; }
+.lesson-media figcaption { margin-top:.5rem; }
+.examples { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+.examples > div { padding:1rem; border:1px solid #b7c9d6; background:#fff; }
+.examples .preferred { background:#003B5C; color:#fff; }
+.lesson-body .lesson-check { background:#FFF2CC; padding:1rem; border:1px solid #b7c9d6; }
+.lesson-bottom { display:flex; justify-content:space-between; flex-wrap:wrap; gap:1rem; }
+.lesson-layout a:focus-visible,.lesson-breadcrumb a:focus-visible { outline:3px solid #005587; outline-offset:3px; }
+@media(max-width:750px) { .lesson-layout,.examples { grid-template-columns:1fr; } }
+</style>
+
+<style>
+.hero-inner > p {color:#222} .hero .breadcrumbs,.hero .breadcrumbs a {color:#003B5C} .hero .breadcrumbs {font-size:1rem;display:flex;flex-wrap:wrap;gap:.35rem;margin:0 0 .75rem}
+.readable-examples > div {min-width:0} .readable-examples h3 {color:inherit;margin-top:0} .read-sample {background:white;color:#222;padding:1rem;border:1px solid #b7c9d6} .read-sample h4 {color:#003B5C;margin:.5rem 0} .hard-sample {font-style:italic;text-decoration:underline;font-weight:bold} .sample-note {font-size:.9rem} .read-app {background:#fff;border:1px solid #b7c9d6;border-left:4px solid #2774AE;padding:1rem;margin:1rem 0} .read-app h4 {margin:0 0 .5rem;color:#003B5C;font-size:1.1rem} .read-path {background:#003B5C;color:white;padding:.6rem .8rem;font-weight:bold} .read-note {background:#FFF2CC;padding:1rem;margin:1rem 0} .slide-sample {background:#003B5C;color:white;padding:clamp(1rem,4vw,2rem);aspect-ratio:16/9;display:flex;flex-direction:column;justify-content:center} .slide-sample .slide-title {font-size:clamp(1.4rem,3vw,2rem);font-weight:bold;color:white} .slide-sample .slide-text {font-size:clamp(1rem,2.5vw,1.5rem);color:white} .font-table {border-collapse:collapse;width:100%;background:white} .font-table th,.font-table td {border:1px solid #667b89;padding:.65rem;text-align:left;overflow-wrap:anywhere} .font-table thead th {background:#003B5C;color:white} .font-table tbody th {background:#FFF2CC;color:#003B5C} .lesson-body {overflow-wrap:anywhere} .lesson-body a {text-decoration:underline}
+</style><style>
+.list-comparison {align-items:stretch}
+.list-comparison > div {min-width:0;display:flex;flex-direction:column;gap:.65rem}
+@supports (grid-template-rows:subgrid) {
+.list-comparison > div {display:grid;grid-template-rows:subgrid;grid-row:span 9}
+}
+.list-comparison h3,.list-comparison h4 {color:inherit;margin:0}
+.list-comparison > div > p {margin:0}
+.list-comparison .read-sample {background:#fff;color:#222;padding:1rem;margin:0}
+.list-comparison .read-sample p {margin:.25rem 0}
+.list-comparison .read-sample ul {margin:.25rem 0;padding-left:1.5rem}
+.list-comparison .announcement {border:1px solid #b7c9d6}
+.list-comparison .list-cue {color:#005587;font-weight:bold}
+.announcement-note {font-size:.9rem}
+.list-reminder {background:#FFF2CC;color:#222;padding:1rem;margin:1rem 0;border-left:4px solid #FFB81C}
+.list-reminder strong {color:#003B5C}
+@media(max-width:750px){.list-comparison > div {display:flex;flex-direction:column;grid-row:auto}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+<div class="header-inner">
+<a aria-label="UCLA Digital Accessibility home" class="site-brand" href="index.html">
+<img alt="UCLA" class="site-brand-logo" src="images/logo_UCLA_blue_boxed.png"/>
+<span class="site-brand-text">
+          Teaching and Learning Center
+          <small>Resources and support</small>
+</span>
+</a>
+<nav aria-label="Primary navigation" class="primary-nav">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="tools-and-techniques.html">Tools &amp; Techniques</a></li>
+<li><a href="training.html">Workshops &amp; Classes</a></li>
+<li><a href="policies.html">Policies &amp; Standards</a></li>
+</ul>
+</nav>
+</div>
+<div class="site-search-row">
+<search class="site-search" role="search">
+<form action="search.html" method="get">
+<label for="site-search-input">Search the site</label>
+<input autocomplete="off" id="site-search-input" name="q" placeholder="Search the site" type="search"/>
+<button type="submit">Search</button>
+</form>
+</search>
+</div>
+</header>
+<!-- =======================================================
+       HERO
+       ======================================================= -->
+<section aria-labelledby="page-title" class="hero">
+<div class="hero-inner" style="padding-bottom: 0.5rem;"><nav aria-label="Breadcrumb" class="breadcrumbs"><a href="index.html">Home</a> <span aria-hidden="true">/</span> <a href="tools-and-techniques.html">Tools &amp; Techniques</a> <span aria-hidden="true">/</span> <a href="techniques.html">Techniques</a> <span aria-hidden="true">/</span> <span aria-current="page">Easy to Read Content</span></nav>
+<span class="eyebrow">Teaching and Learning Center Digital Accessibility</span>
+<br/>
+<h1 id="page-title" style="padding-top: 0.5rem;">Easy to Read Content</h1>
+<p style="margin-bottom: 0;">Make course materials comfortable to read, easy to scan, and accessible to everyone.</p>
+</div>
+</section>
+<!-- =======================================================
+       MAIN
+       ======================================================= -->
+<main id="main-content" tabindex="-1">
+<div class="lesson-layout">
+<nav aria-label="On this page" class="lesson-toc"><h2>On this page</h2><ul><li><a href="#intro">Introduction</a></li><li><a href="#why">Why it matters</a></li><li><a href="#typography">Choose readable typography</a></li><li><a href="#lists">Use built-in lists</a></li><li><a href="#applications">Create and check lists in your application</a></li><li><a href="#spacing">Make information manageable</a></li><li><a href="#slides">Readable slide presentations</a></li><li><a href="#fonts">Choose fonts across operating systems</a></li><li><a href="#video">Watch and learn</a></li><li><a href="#checklist">Quick checklist</a></li><li><a href="#references">Resources</a></li></ul></nav>
+<article class="lesson-body">
+<section id="intro" tabindex="-1"><h2>Introduction</h2><p>Accessibility also involves making documents, webpages and presentations comfortable to read. Choose clear, readable fonts, maintain sufficient font size, and organize information so students can find and understand it.</p></section>
+<section id="why" tabindex="-1"><h2>Why it matters</h2><p>Readable typography and manageable sections support students with low vision, reading or cognitive disabilities, and everyone! Meaningful structure also helps assistive technology communicate how information is organized.</p></section>
+<section id="typography" tabindex="-1"><h2>Choose readable typography</h2><p>Use clear fonts such as Arial, Verdana or Calibri. Choose a comfortable size for the medium and audience, with sufficient contrast and spacing.</p><p>Avoid excessive use of:</p><ul><li>ALL CAPS</li><li>Italics and bolding &lpar;Use thoughfully.&rpar;</li><li>Underlining for emphasis &lpar;Underlining is commonly associated with hyperlinks.&rpar;</li><li>Overly decorative fonts</li><li>Dense blocks of text</li></ul><div class="examples readable-examples"><div class="avoid"><h3>Instead of this</h3><div class="read-sample"><p aria-hidden="true" class="hard-sample">REVIEW THE COURSE MATERIALS BEFORE CLASS.</p></div><p>Excessive capitalization, italics and underlining compete for attention.</p></div><div class="preferred"><h3>Try this</h3><div class="read-sample"><p><strong>Before class:</strong> Review the course materials.</p></div><p>Clear typography and selective emphasis make the instruction easier to read.</p></div></div></section>
+<section id="lists" tabindex="-1"><h2>Use built-in lists</h2><p>Lists organize related information and break up dense content. Just as text that looks like a heading may not be a true heading, text that looks like a list may not contain list structure.</p><p>Use the application's built-in bulleted or numbered list tools rather than manually typing bullets, dashes, asterisks or numbers. Screen readers can recognize list structure and may announce the number of items and item boundaries.</p><p>Use bullets for related items without a required order, and numbers for sequences or steps. Do not use lists simply to indent text or create a visual layout.</p><div class="examples readable-examples list-comparison">
+<div class="avoid">
+<h3>Instead of this</h3>
+<p><strong>Manually typed bullets</strong></p>
+<div class="read-sample"><p>• Read the chapter</p><p>• Review the slides</p><p>• Complete the quiz</p></div>
+<h4>How it was created</h4><p>The author manually typed a bullet character before each line of text.</p>
+<h4>What a screen reader may announce</h4>
+<div class="read-sample announcement"><p>Bullet, Read the chapter.</p><p>Bullet, Review the slides.</p><p>Bullet, Complete the quiz.</p></div>
+<h4>What's wrong?</h4><p>The screen reader may read each line as ordinary text, without identifying the three items as a related list.</p>
+</div>
+<div class="preferred">
+<h3>Try this</h3>
+<p><strong>Built-in bulleted list</strong></p>
+<div class="read-sample"><ul><li>Read the chapter</li><li>Review the slides</li><li>Complete the quiz</li></ul></div>
+<h4>How it was created</h4><p>The author selected the text and applied the application's built-in bulleted list tool.</p>
+<h4>What a screen reader may announce</h4>
+<div class="read-sample announcement"><p class="list-cue">List with three items.</p><p>Bullet, Read the chapter.</p><p>Bullet, Review the slides.</p><p>Bullet, Complete the quiz.</p><p class="list-cue">Out of list.</p></div>
+<h4>What's improved?</h4><p>The screen reader can identify the list, communicate the number of items and provide information about its structure.</p>
+</div></div>
+<p class="announcement-note">Illustrative screen reader announcements. Exact wording varies by application, screen reader and settings.</p>
+<div class="list-reminder"><strong>Remember</strong><p>Just because something looks like a list doesn't mean it is a list. Always use the application's built-in list formatting tools.</p></div>
+<h3 id="applications" tabindex="-1">Create and check lists in your application</h3><p>These menu paths are instructional text, not interactive controls. Menu names may vary by version.</p>
+<div class="read-app"><h4>Microsoft Word</h4><div class="read-path">Home &gt; Paragraph &gt; Bullets or Numbering</div><p>Select the paragraph and apply a built-in list. Check that adding a new item continues the list automatically.</p></div>
+<div class="read-app"><h4>Google Docs</h4><div class="read-path">Format &gt; Bullets &amp; numbering</div><p>Select the text and choose a bulleted or numbered list. Verify the structure in the intended reading or export format.</p></div>
+<div class="read-app"><h4>Microsoft PowerPoint</h4><div class="read-path">Home &gt; Paragraph &gt; Bullets or Numbering</div><p>Use built-in list formatting in a text placeholder. Check the slide reading order and exported format.</p></div>
+<div class="read-app"><h4>Bruin Learn</h4><div class="read-path">Rich Content Editor &gt; Bulleted or numbered list</div><p>Select the text and apply the list tool. In HTML, verify that unordered lists use <code>&lt;ul&gt;</code>, ordered lists use <code>&lt;ol&gt;</code>, and list items use <code>&lt;li&gt;</code>.</p></div></section>
+<section id="spacing" tabindex="-1"><h2>Make information manageable</h2><p>Long, uninterrupted blocks of text can be difficult to scan and process. Use adequate spacing and break information into short paragraphs, clearly labeled sections, meaningful headings, bulleted lists and numbered lists.</p><div class="examples readable-examples"><div class="avoid"><h3>Before — dense content</h3><div class="read-sample"><p>Before class, read Chapter 4 and review the lecture slides. Bring two questions to discuss. After class, complete the reflection and submit it by Friday.</p></div></div><div class="preferred"><h3>After — organized content</h3><div class="read-sample"><h4>Before class</h4><ul><li>Read Chapter 4.</li><li>Review the lecture slides.</li><li>Bring two discussion questions.</li></ul><h4>After class</h4><p>Complete the reflection and submit it by Friday.</p></div></div></div><br><h2>Resizing and reflow of content</h2><p>Resizing means that users must be able to scale text up to 200% without losing content or functionality. Check this by changing the zoom setting in your browser or applications to 200%.</p><p>Reflow refers to the users ability to zoom up to 400% on a standard 1280px wide desktop screen and content must form into a single column, and horizontal scrolling must not be needed to see all content.</section>
+<section id="slides" tabindex="-1"><h2>Readable slide presentations</h2><p>Typography has a significant impact on how easily students can read presentation content. As a practical starting point, use:</p><ul><li>Clear sans serif fonts, such as Arial, Verdana or Calibri.</li><li>At least 30-point text for slide titles.</li><li>At least 24-point text for body text.</li><li>Limited use of all caps, italics and underlining.</li></ul><p>These sizes are design recommendations, not universal WCAG minimum font sizes. Consider viewing distance and the audience.</p><figure class="lesson-media"><div class="slide-sample"><p class="slide-title">Course overview</p><p class="slide-text">Read the chapter.<br/>Review the slides.<br/>Bring two questions.</p></div><figcaption>Illustrative slide with a clear title and three short instructions. Divide content across multiple slides rather than shrinking the text.</figcaption></figure></section>
+<section id="fonts" tabindex="-1"><h2>Choose fonts thta work across operating systems</h2><table class="font-table"><thead><tr><th scope="col">Font</th><th scope="col">Practical considerations</th></tr></thead><tbody><tr><th scope="row">Arial</th><td>Widely available on Windows and macOS and supported in Office and Google Docs.</td></tr><tr><th scope="row">Aptos / Calibri</th><td>Common in Microsoft Office; availability outside Office can vary.</td></tr><tr><th scope="row">Helvetica</th><td>Common on macOS; may be substituted on Windows.</td></tr><tr><th scope="row">Verdana / Georgia</th><td>Other widely available cross-platform choices; Georgia is a serif font.</td></tr></tbody></table><div class="read-note"><strong>Bottom line: Use Arial for consistency.</strong><p>Arial is a practical default, not an accessibility requirement. Check the final document on the platforms students will use. For webpages, specify fallback fonts such as <code>Arial, Helvetica, sans-serif</code>.</p></div></section>
+<section class="lesson-media" id="video" tabindex="-1"><h2>Watch and learn</h2><div class="media-placeholder">Instructional video space</div><p>Video and transcript coming soon.</p></section>
+<section class="lesson-check" id="checklist" tabindex="-1"><h2>Quick checklist</h2><ul><li>Choose clear fonts and readable sizes.</li><li>Use adequate spacing and short paragraphs.</li><li>Use meaningful headings and built-in lists.</li><li>Reserve underlining for links where possible.</li><li>Use readable slide titles and body text.</li><li>Check font availability, contrast, zoom and reading order.</li></ul></section>
+<section id="references" tabindex="-1"><h2>Resources</h2><ul><li><a href="https://www.w3.org/WAI/tips/writing/">W3C: Writing for web accessibility</a></li><li><a href="https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships.html">W3C: Info and Relationships</a></li><li><a href="https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html">W3C: Text Spacing</a></li><li><a href="headings-and-structure.html">Headings and structure</a></li><li><a href="color-contrast.html">Color contrast</a></li></ul></section><nav aria-label="Tutorial navigation" class="lesson-bottom"><a href="techniques.html">← All tutorials</a></nav>
+</article></div></main>
+<!-- =======================================================
+       FOOTER
+       ======================================================= -->
+<footer>
+<div class="footer-inner">
+<p>
+        © UCLA — Digital Accessibility
+      </p>
+<a class="footer-link" href="accessibility.html">
+        Accessibility statement
+      </a>
+</div>
+</footer>
+<script defer="" src="search.js"></script>
+</body>
+</html>
