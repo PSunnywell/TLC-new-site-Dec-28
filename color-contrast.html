@@ -1,50 +1,122 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Learn how color and contrast affect readability and accessibility."><title>Color & Contrast | UCLA Digital Accessibility</title><link rel="stylesheet" href="styles.css"></head><body>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Choose colors that make course content readable and meaningful for everyone." name="description"/>
+<title>Color contrast | UCLA Digital Accessibility</title>
+<link href="styles.css" rel="stylesheet"/>
+<style>
+.lesson-breadcrumb { margin:0 0 1rem; padding-bottom:1rem; border-bottom:1px solid #2774AE; }
+.lesson-breadcrumb a,.lesson-layout a { color:#005587; }
+#main-content { padding-top:1.5rem; }
+.lesson-layout { display:grid; grid-template-columns:minmax(190px,250px) minmax(0,1fr); gap:2rem; align-items:start; }
+.lesson-toc { background:#fff; border:1px solid #b7c9d6; border-top:4px solid #2774AE; padding:1rem; }
+.lesson-toc h2 { margin-top:0; font-size:1.2rem; color:#003B5C; }
+.lesson-toc ul { padding-left:1.25rem; }
+.lesson-toc li { margin:.5rem 0; }
+.lesson-body { min-width:0; }
+.lesson-body section { margin:0 0 1.5rem; padding:1rem 0; border-bottom:1px solid #b7c9d6; scroll-margin-top:1rem; }
+.lesson-body h2 { color:#003B5C; margin:0 0 .75rem; }
+.lesson-body p { margin:.5rem 0; }
+.lesson-media { margin:1rem 0; padding:1rem; background:#fff; border:1px solid #b7c9d6; }
+.media-placeholder { min-height:100px; display:grid; place-items:center; border:1px dashed #767676; color:#505050; padding:1rem; text-align:center; }
+.lesson-media figcaption { margin-top:.5rem; }
+.examples { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+.examples > div { padding:1rem; border:1px solid #b7c9d6; background:#fff; }
+.examples .preferred { background:#003B5C; color:#fff; }
+.lesson-body .lesson-check { background:#FFF2CC; padding:1rem; border:1px solid #b7c9d6; }
+.lesson-bottom { display:flex; justify-content:space-between; flex-wrap:wrap; gap:1rem; }
+.lesson-layout a:focus-visible,.lesson-breadcrumb a:focus-visible { outline:3px solid #005587; outline-offset:3px; }
+@media(max-width:750px) { .lesson-layout,.examples { grid-template-columns:1fr; } }
+</style><style>
+.hero-inner > p {color:#222} .hero .breadcrumbs,.hero .breadcrumbs a {color:#003B5C} .hero .breadcrumbs {font-size:1rem;display:flex;flex-wrap:wrap;gap:.35rem;margin:0 0 .75rem}
+.ratio-table {border-collapse:collapse;width:100%;background:white} .ratio-table th,.ratio-table td {padding:.65rem;border:1px solid #667b89;text-align:left;overflow-wrap:anywhere} .ratio-table thead th {background:#003B5C;color:white} .ratio-table tbody th {background:#FFF2CC;color:#003B5C}
+.contrast-pairs {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem} .swatch {background:white;border:1px solid #b7c9d6;padding:1rem;font-size:1rem} .low {color:#999} .high {color:#222} .assignment-sample {background:white;color:#222;padding:1rem;border:1px solid #b7c9d6} .color-examples h3 {color:inherit;margin-top:0} .instruction-bar {background:#003B5C;color:white;padding:.6rem .8rem;font-weight:700} .chart-demo {display:block;width:100%;height:auto} .lesson-body {overflow-wrap:anywhere} .lesson-body a {text-decoration:underline} @media(max-width:750px){.contrast-pairs{grid-template-columns:1fr}}
+</style>
+<style>
+.tool-instructions { display:grid; gap:1rem; margin:1rem 0; }
+.color-tool { background:#fff; color:#222; border:1px solid #b7c9d6; border-left:4px solid #2774AE; padding:1rem; min-width:0; }
+.color-tool h4 { margin:0 0 .5rem; font-size:1.15rem; line-height:1.4; }
+.color-tool h4 a { color:#005587; text-decoration:underline; text-underline-offset:3px; }
+.color-tool .tool-step-label { color:#003B5C; margin:.75rem 0 .25rem; }
+.color-tool ol { margin:.25rem 0 0; padding-left:1.5rem; }
+.color-tool li { margin:.25rem 0; }
+</style>
+</head>
+<body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
 <header class="site-header">
-    <div class="header-inner">
-      <a class="site-brand" href="index.html" aria-label="UCLA Digital Accessibility home">
-        <img class="site-brand-logo" src="images/logo_UCLA_blue_boxed.png" alt="UCLA">
-        <span class="site-brand-text">
+<div class="header-inner">
+<a aria-label="UCLA Digital Accessibility home" class="site-brand" href="index.html">
+<img alt="UCLA" class="site-brand-logo" src="images/logo_UCLA_blue_boxed.png"/>
+<span class="site-brand-text">
           Teaching and Learning Center
           <small>Resources and support</small>
-        </span>
-      </a>
-      <nav class="primary-nav" aria-label="Primary navigation">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="tools-and-techniques.html">Tools &amp; Techniques</a></li>
-          <li><a href="training.html">Workshops &amp; Classes</a></li>
-          <li><a href="policies.html">Policies &amp; Standards</a></li>
-        </ul>
-      </nav>
-    </div>
-
-    <div class="site-search-row">
-      <search class="site-search" role="search">
-        <form action="search.html" method="get">
-          <label for="site-search-input">Search the site</label>
-          <input id="site-search-input" name="q" type="search" placeholder="Search the site" autocomplete="off">
-          <button type="submit">Search</button>
-        </form>
-      </search>
-    </div>
-  </header>
-<section aria-labelledby="page-title" class="hero"><div class="hero-inner" style="padding-bottom: 0.5rem;"><nav aria-label="Breadcrumb" class="breadcrumbs"><a href="index.html">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">Color &amp; Contrast</span></nav>
+</span>
+</a>
+<nav aria-label="Primary navigation" class="primary-nav">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="tools-and-techniques.html">Tools &amp; Techniques</a></li>
+<li><a href="training.html">Workshops &amp; Classes</a></li>
+<li><a href="policies.html">Policies &amp; Standards</a></li>
+</ul>
+</nav>
+</div>
+<div class="site-search-row">
+<search class="site-search" role="search">
+<form action="search.html" method="get">
+<label for="site-search-input">Search the site</label>
+<input autocomplete="off" id="site-search-input" name="q" placeholder="Search the site" type="search"/>
+<button type="submit">Search</button>
+</form>
+</search>
+</div>
+</header>
+<!-- =======================================================
+       HERO
+       ======================================================= -->
+<section aria-labelledby="page-title" class="hero">
+<div class="hero-inner" style="padding-bottom: 0.5rem;"><nav aria-label="Breadcrumb" class="breadcrumbs"><a href="index.html">Home</a> <span aria-hidden="true">/</span> <a href="tools-and-techniques.html">Tools &amp; Techniques</a> <span aria-hidden="true">/</span> <a href="techniques.html">Techniques</a> <span aria-hidden="true">/</span> <span aria-current="page">Color contrast</span></nav>
 <span class="eyebrow">Teaching and Learning Center Digital Accessibility</span>
 <br/>
-
-
-<h1 id="page-title" style="padding-top: 0.5rem;">Color &amp; Contrast</h1><p style="margin-bottom: 0;">Learn how color and contrast affect readability and accessibility.</p>
-</div></section>
-<main id="main-content">
-<section class="content-section" aria-labelledby="topics-heading"><div class="section-heading"><h2 id="topics-heading">Explore related resources</h2><p>Choose a topic below. Each entire box is a single keyboard-focusable link.</p></div><div class="topic-grid"><a class="topic-card" href="slide-presentations.html"><h3>Slide Presentations</h3><p>Create slide decks that are readable, navigable, and usable with assistive technology.</p></a>
-<a class="topic-card" href="documents.html"><h3>Documents</h3><p>Prepare accessible Word documents, PDFs, spreadsheets, and other files.</p></a>
-<a class="topic-card" href="bruin-learn.html"><h3>Bruin Learn</h3><p>Build accessible course content, pages, assignments, quizzes, and learning activities in Bruin Learn.</p></a>
-<a class="topic-card" href="media.html"><h3>Media</h3><p>Make video and audio accessible with captions, transcripts, descriptions, and usable players.</p></a>
-<a class="topic-card" href="alt-text.html"><h3>Alt Text</h3><p>Write concise, meaningful alternative text for images, charts, and other visual content.</p></a></div></section>
-<section class="content-section"><div class="support-banner"><div class="support-banner-text"><h2>Need accessibility help?</h2><p>Contact the accessibility team for guidance, consultation, or assistance.</p></div><a class="support-button" href="support.html">Get accessibility support</a></div></section>
-</main>
-<footer class="site-footer"><div class="footer-inner"><p>&copy; UCLA — Digital Accessibility</p><nav class="footer-nav" aria-label="Footer navigation"><ul><li><a href="accessibility.html">Accessibility</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="contact.html">Contact</a></li></ul></nav></div></footer>
-<script src="search.js" defer></script>
-</body></html>
+<h1 id="page-title" style="padding-top: 0.5rem;">Color contrast</h1>
+<p style="margin-bottom: 0;">Choose colors that make course content readable for everyone.</p>
+</div>
+</section>
+<!-- =======================================================
+       MAIN
+       ======================================================= -->
+<main id="main-content" tabindex="-1">
+<div class="lesson-layout">
+<nav aria-label="On this page" class="lesson-toc"><h2>On this page</h2><ul><li><a href="#intro">Introduction</a></li><li><a href="#why">Why it matters</a></li><li><a href="#ratios">WCAG contrast ratios</a></li><li><a href="#steps">How to do it</a></li><li><a href="#examples">Before and after: Don't communicate meaning with color alone</a></li><li><a href="#charts">Color in data visualizations</a></li><li><a href="#video">Watch and learn</a></li><li><a href="#checklist">Quick checklist</a></li><li><a href="#references">Resources</a></li></ul></nav>
+<article class="lesson-body">
+<section id="intro" tabindex="-1"><h2>Introduction</h2><p>Color can make course content visually engaging and help organize information, but poor color choices can create accessibility barriers.</p><p>Color contrast is not just about the contrast between foreground and background but also between data marks in data visualizatons, and for text within images.</p></section>
+<section id="why" tabindex="-1"><h2>Why it matters</h2><p>Good contrast helps students with low vision, color vision differences, and students reading in bright light or on small screens. Information should remain understandable even when colors cannot be distinguished.</p></section>
+<section id="ratios" tabindex="-1"><h2>WCAG contrast ratios</h2><p>WCAG Level AA requires the following minimum ratios for text and images of text (with limited exceptions):</p><table class="ratio-table"><thead><tr><th scope="col">Content</th><th scope="col">Minimum ratio</th></tr></thead><tbody><tr><th scope="row">Normal text</th><td>4.5:1</td></tr><tr><th scope="row">Large text (18 pt or 14 pt bold, or larger)</th><td>3:1</td></tr><tr><th scope="row">Essential graphical objects and visual information identifying controls and states</th><td>3:1 against relevant adjacent colors</td></tr></tbody></table><p>For web content, 18 pt is approximately 24 CSS pixels, and 14 pt is approximately 18.67 CSS pixels. Do not round a failing ratio up to a passing one.</p>
+<figure class="lesson-media"><h3>Compare text contrast</h3><div class="contrast-pairs"><div><div aria-hidden="true" class="swatch low">Course overview</div><p><strong>Fails: 2.85:1</strong><br/>#999999 on #FFFFFF</p></div><div><div aria-hidden="true" class="swatch high">Course overview</div><p><strong>Passes: 15.91:1</strong><br/>#222222 on #FFFFFF</p></div></div><figcaption>The same text is harder to read when its foreground and background have insufficient contrast. The low-contrast sample is illustrative; its text is repeated in accessible form here: Course overview.</figcaption></figure></section>
+<section id="steps" tabindex="-1"><h2>How to do it</h2><ol><li>Identify the foreground and background colors.</li><li>Determine the applicable contrast requirement based on text size, weight or graphical function.</li><li>Measure the ratio using a contrast checker rather than relying only on your eyes.</li><li>Adjust the colors until the required ratio is met. Check hover, focus and selected states where relevant.</li><li>Check whether information is still understandable without color.</li></ol><h3>Tools for checking color</h3><div class="tool-instructions"><div class="color-tool"><h4><a href="https://webaim.org/resources/contrastchecker/bookmarklet">WebAIM contrast checker bookmarklet</a></h4><p>Use this tool to check color contrast on any materials.</p><p class="tool-step-label"><strong>How to use it</strong></p><ol><li>Open the bookmarklet page.</li><li>Follow the installation instructions to add the bookmarklet to your browser.</li><li>You can now check contrast on documents, images, data visualizations, and webpages.</li></ol></div><div class="color-tool"><h4><a href="https://chromewebstore.google.com/detail/ffmdflnkahdfgkhneidigopdlokgipki">Colorblindness Emulator</a></h4><p>Preview content with different types of color vision deficiency.</p><p class="tool-step-label"><strong>How to use it</strong></p><ol><li>Open the Chrome Web Store.</li><li>Install the extension and open the webpage you want to review.</li><li>Select a color vision simulation and check whether information remains distinguishable. Consider the results when choosing which colors to use.</li></ol></div><div class="color-tool"><h4><a href="https://www.lisagaudette.com/Projects/Colours/contrast_matrix.html">Colour Contrast Matrix Generator</a></h4><p>This tool creates accessible color palettes. Great for use when creating data visualizations with many colors.</p><p class="tool-step-label"><strong>How to use it</strong></p><ol><li>Enter your palette colors.</li><li>Compare the contrast ratios between relevant color pairs.</li><li>Adjust colors that do not meet the applicable contrast requirements.</li></ol></div></div></section>
+<section id="examples" tabindex="-1"><h2>Before and after: Don't communicate meaning with color alone</h2><p>Imagine an assignment page that says: Items in red are required. Items in green are optional. If a student cannot perceive the difference between those colors, the distinction disappears.</p><div class="examples color-examples"><div class="avoid"><h3>Instead of this</h3><div class="assignment-sample"><p style="color:#A51C30">Submit Reflection Paper</p><p style="color:#17643A">Review Supplemental Reading</p></div><p>Only color distinguishes required and optional items.</p></div><div class="preferred"><h3>Try this</h3><div class="assignment-sample"><p style="color:#A51C30"><strong>REQUIRED:</strong> Submit Reflection Paper</p><p style="color:#17643A"><strong>OPTIONAL:</strong> Review Supplemental Reading</p></div><p>Labels communicate the distinction independently of color.</p></div></div><p>You can still use color—but pair it with another visual or textual indicator, such as labels or patterns.</p></section>
+<section id="charts" tabindex="-1"><h2>Color in data visualizations</h2><p>Check text against the background and essential data markers against their backgrounds and relevant adjacent markers. Use shapes, patterns, direct labels or line styles so color is not the only way to identify a data series.</p><figure class="lesson-media"><svg aria-labelledby="chart-title chart-desc" class="chart-demo" role="img" viewbox="0 0 480 250"><title id="chart-title">Example of a chart using shapes and line styles</title><desc id="chart-desc">Course A, solid line with circles, increases from 20 to 40 to 60. Course B, dashed line with squares, increases from 10 to 30 to 50.</desc><rect fill="white" height="250" width="480"></rect><g fill="none" stroke="#667b89"><path d="M55 20V190H455"></path><path d="M55 140H455 M55 90H455 M55 40H455" stroke-dasharray="3 4"></path></g><g fill="#222" font-size="14"><text x="24" y="195">0</text><text x="18" y="145">20</text><text x="18" y="95">40</text><text x="18" y="45">60</text><text x="75" y="213">Week 1</text><text x="220" y="213">Week 2</text><text x="365" y="213">Week 3</text></g><path d="M100 140L245 90L390 40" fill="none" stroke="#003B5C" stroke-width="3"></path><path d="M100 165L245 115L390 65" fill="none" stroke="#A51C30" stroke-dasharray="8 5" stroke-width="3"></path><g fill="#003B5C"><circle cx="100" cy="140" r="6"></circle><circle cx="245" cy="90" r="6"></circle><circle cx="390" cy="40" r="6"></circle></g><g fill="#A51C30"><rect height="12" width="12" x="94" y="159"></rect><rect height="12" width="12" x="239" y="109"></rect><rect height="12" width="12" x="384" y="59"></rect></g><g fill="#222" font-size="14"><text x="65" y="240">● Course A — solid</text><text x="255" y="240">■ Course B — dashed</text></g></svg><figcaption>Illustrative data: Course A rises from 20 to 40 to 60; Course B rises from 10 to 30 to 50. Shapes and line styles distinguish the two series without relying on color.</figcaption></figure></section>
+<section class="lesson-media" id="video" tabindex="-1"><h2>Watch and learn</h2><div class="media-placeholder">Instructional video space</div><p>Video and transcript coming soon.</p></section>
+<section class="lesson-check" id="checklist" tabindex="-1"><h2>Quick checklist</h2><ul><li>Normal text meets 4.5:1 contrast.</li><li>Large text meets 3:1 contrast.</li><li>Essential graphical objects and control indicators meet applicable non-text contrast requirements.</li><li>Use a contrast checker to verify colors.</li><li>Use labels, shapes or patterns in addition to color.</li><li>Check charts, links and interactive states.</li></ul></section>
+<section id="references" tabindex="-1"><h2>Resources</h2><ul><li><a href="https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html">W3C: Contrast (Minimum)</a></li><li><a href="https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html">W3C: Non-text Contrast</a></li><li><a href="https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html">W3C: Use of Color</a></li><li><a href="tools.html">Explore accessibility tools</a></li></ul></section><nav aria-label="Tutorial navigation" class="lesson-bottom"><a href="techniques.html">← All tutorials</a></nav>
+</article></div></main>
+<!-- =======================================================
+       FOOTER
+       ======================================================= -->
+<footer>
+<div class="footer-inner">
+<p>
+        © UCLA — Digital Accessibility
+      </p>
+<a class="footer-link" href="accessibility.html">
+        Accessibility statement
+      </a>
+</div>
+</footer>
+<script defer="" src="search.js"></script>
+</body>
+</html>

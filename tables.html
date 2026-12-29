@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Use tables for data and identify headers." name="description"/>
+<title>Accessible Tables | UCLA Digital Accessibility</title>
+<link href="styles.css" rel="stylesheet"/>
+<style>
+.lesson-breadcrumb { margin:0 0 1rem; padding-bottom:1rem; border-bottom:1px solid #2774AE; }
+.lesson-breadcrumb a,.lesson-layout a { color:#005587; }
+#main-content { padding-top:1.5rem; }
+.lesson-layout { display:grid; grid-template-columns:minmax(190px,250px) minmax(0,1fr); gap:2rem; align-items:start; }
+.lesson-toc { background:#fff; border:1px solid #b7c9d6; border-top:4px solid #2774AE; padding:1rem; }
+.lesson-toc h2 { margin-top:0; font-size:1.2rem; color:#003B5C; }
+.lesson-toc ul { padding-left:1.25rem; }
+.lesson-toc li { margin:.5rem 0; }
+.lesson-body { min-width:0; }
+.lesson-body section { margin:0 0 1.5rem; padding:1rem 0; border-bottom:1px solid #b7c9d6; scroll-margin-top:1rem; }
+.lesson-body h2 { color:#003B5C; margin:0 0 .75rem; }
+.lesson-body p { margin:.5rem 0; }
+.lesson-media { margin:1rem 0; padding:1rem; background:#fff; border:1px solid #b7c9d6; }
+.media-placeholder { min-height:100px; display:grid; place-items:center; border:1px dashed #767676; color:#505050; padding:1rem; text-align:center; }
+.lesson-media figcaption { margin-top:.5rem; }
+.examples { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+.examples > div { padding:1rem; border:1px solid #b7c9d6; background:#fff; }
+.examples .preferred { background:#003B5C; color:#fff; }
+.lesson-body .lesson-check { background:#FFF2CC; padding:1rem; border:1px solid #b7c9d6; }
+.lesson-bottom { display:flex; justify-content:space-between; flex-wrap:wrap; gap:1rem; }
+.lesson-layout a:focus-visible,.lesson-breadcrumb a:focus-visible { outline:3px solid #005587; outline-offset:3px; }
+@media(max-width:750px) { .lesson-layout,.examples { grid-template-columns:1fr; } }
+</style><style>
+.table-examples {grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+.table-examples > div {min-width:0}
+.table-examples h3 {color:inherit;margin-top:0}
+.table-examples .table-scroll {overflow-x:auto;max-width:100%;margin:12px 0;padding:4px;background:#fff;color:#222}
+.table-scroll:focus-visible {outline:3px solid #FFB81C;outline-offset:3px;box-shadow:0 0 0 2px #003B5C}
+.table-examples table {border-collapse:collapse;width:100%;background:#fff;color:#222;font-size:.9rem}
+.table-examples caption {font-weight:bold;text-align:left;padding:8px 0}
+.table-examples th,.table-examples td {border:1px solid #667b89;padding:8px;text-align:left;vertical-align:top}
+.table-examples thead th,.table-examples .avoid tr:first-child td {background:#003B5C;color:#fff;font-weight:bold}
+.table-examples tbody th {background:#FFF2CC;color:#003B5C}
+.hero-inner > p {color:#222}
+@media(max-width:1000px){.table-examples{grid-template-columns:1fr}}
+</style><style>
+.table-instructions figure { margin:1rem 0; }
+.table-instructions h4 { color:#003B5C; margin:0 0 .75rem; }
+.table-interface { background:#f5f7fa; color:#222; border:1px solid #b7c9d6; padding:.75rem; }
+.table-interface-bar { background:#003B5C; color:#fff; padding:.5rem .75rem; font-weight:700; }
+.table-interface-sample { border-collapse:collapse; width:100%; table-layout:fixed; background:#fff; color:#222; }
+.table-interface-sample th,.table-interface-sample td { border:1px solid #b7c9d6; padding:.4rem; text-align:left; overflow-wrap:anywhere; }
+.table-interface-sample th { background:#FFF2CC; color:#003B5C; }
+
+.table-interface-path { margin:.5rem 0 .75rem; }
+</style></head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+<div class="header-inner">
+<a aria-label="UCLA Digital Accessibility home" class="site-brand" href="index.html">
+<img alt="UCLA" class="site-brand-logo" src="images/logo_UCLA_blue_boxed.png"/>
+<span class="site-brand-text">
+          Teaching and Learning Center
+          <small>Resources and support</small>
+</span>
+</a>
+<nav aria-label="Primary navigation" class="primary-nav">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="tools-and-techniques.html">Tools &amp; Techniques</a></li>
+<li><a href="training.html">Workshops &amp; Classes</a></li>
+<li><a href="policies.html">Policies &amp; Standards</a></li>
+</ul>
+</nav>
+</div>
+<div class="site-search-row">
+<search class="site-search" role="search">
+<form action="search.html" method="get">
+<label for="site-search-input">Search the site</label>
+<input autocomplete="off" id="site-search-input" name="q" placeholder="Search the site" type="search"/>
+<button type="submit">Search</button>
+</form>
+</search>
+</div>
+</header>
+<!-- =======================================================
+       HERO
+       ======================================================= -->
+<section aria-labelledby="page-title" class="hero">
+<div class="hero-inner" style="padding-bottom: 0.5rem;"><nav aria-label="Breadcrumb" class="breadcrumbs"><a href="index.html">Home</a> <span aria-hidden="true">/</span> <a href="tools-and-techniques.html">Tools &amp; Techniques</a> <span aria-hidden="true">/</span> <a href="techniques.html">Techniques</a> <span aria-hidden="true">/</span> <span aria-current="page">Accessible Tables</span></nav>
+<span class="eyebrow">Teaching and Learning Center Digital Accessibility</span>
+<br/>
+<h1 id="page-title" style="padding-top: 0.5rem;">Accessible Tables</h1>
+<p style="margin-bottom: 0;">Use tables for data and identify headers.</p>
+</div>
+</section>
+<!-- =======================================================
+       MAIN
+       ======================================================= -->
+<main id="main-content" tabindex="-1">
+<div class="lesson-layout">
+<nav aria-label="On this page" class="lesson-toc"><h2>On this page</h2><ul><li><a href="#intro">Introduction</a></li><li><a href="#why">Why it matters</a></li><li><a href="#steps">How to do it</a></li><li><a href="#applications">Tables in your application</a></li><li><a href="#examples">Examples</a></li><li><a href="#video">Watch and learn</a></li><li><a href="#checklist">Quick checklist</a></li><li><a href="#references">Resources</a></li></ul></nav>
+<article class="lesson-body">
+<section id="intro" tabindex="-1"><h2>Introduction</h2><p>Tables organize data and help readers compare information. Use them for data, not to control the visual layout of a document.</p></section>
+<section id="why" tabindex="-1"><h2>Why it matters</h2><p>Row and column headers tell readers what the data represents. Properly identified headers help screen reader users understand each cell in context, rather than hearing isolated values.</p></section>
+<section id="steps" tabindex="-1"><h2>How to do it</h2><ol><li>Use a simple table and provide a meaningful title or caption.</li><li>Identify column headers and, when appropriate, row headers. In Microsoft Word, use Insert &gt; Table and identify the header row in Table Design. Set the header row to repeat on subsequent pages for long tables.</li><li>Avoid merged or split cells, nested tables, multiple levels of headings, irregular cell arrangements, and blank rows or columns used for spacing. Divide complicated tables into simpler tables when possible.</li><li>Use meaningful text such as “No data” for missing values when appropriate. Do not rely on color alone to communicate information.</li><li>Test keyboard navigation and reading order from top left to bottom right. In Word, Tab moves between cells; on the web, use screen reader table navigation to check ordinary data cells and their associated headers.</li></ol><p><strong>Google Docs:</strong> Header association options are limited compared with HTML. Pinning header rows can help, but verify that header information is conveyed in the intended reading or export format.</p><div class="table-instructions" id="applications" tabindex="-1"><h3>Create and check accessible tables in your application</h3><p>These simplified interface illustrations show where to find table settings. They are not actual screenshots; menu names and options may vary by version.</p><figure class="lesson-media"><h4>1. Microsoft Word</h4><div aria-hidden="true" class="table-interface"><div class="table-interface-bar">Insert  &gt; Table</div><div class="table-interface-bar table-interface-path">Table Design &gt; Header Row</div><table class="table-interface-sample" role="presentation"><thead><tr><th>Assignment</th><th>Due date</th><th>Points</th></tr></thead><tbody><tr><td>Essay</td><td>Jan 15</td><td>25</td></tr><tr><td>Quiz</td><td>Jan 22</td><td>10</td></tr></tbody></table></div><figcaption><p><strong>Create:</strong> Select Insert &gt; Table and create a simple table. Click inside it, open Table Design, and select Header Row. For a table spanning pages, select the first row and use Table Layout &gt; Repeat Header Rows.</p><p><strong>Check:</strong> Run Review &gt; Check Accessibility and review table warnings. Test the exported document with a screen reader; visual header formatting alone does not guarantee header associations.</p></figcaption></figure><figure class="lesson-media"><h4>2. Microsoft PowerPoint</h4><div aria-hidden="true" class="table-interface"><div class="table-interface-bar">Insert &gt; Table</div><div class="table-interface-bar table-interface-path">Table Design &gt; Header Row</div><table class="table-interface-sample" role="presentation"><thead><tr><th>Assignment</th><th>Due date</th><th>Points</th></tr></thead><tbody><tr><td>Essay</td><td>Jan 15</td><td>25</td></tr><tr><td>Quiz</td><td>Jan 22</td><td>10</td></tr></tbody></table></div><figcaption><p><strong>Create:</strong> Insert a native table rather than an image of a table. Click inside the table and select Header Row on the Table Design tab. Keep the table simple and give the slide a descriptive title.</p><p><strong>Check:</strong> Run Review &gt; Check Accessibility. Verify the slide reading order and test that table headers are conveyed in the intended presentation or export format.</p></figcaption></figure><figure class="lesson-media"><h4>3. Google Docs</h4><div aria-hidden="true" class="table-interface"><div class="table-interface-bar">Insert &gt; Table</div><div class="table-interface-bar table-interface-path">Table properties &gt; Pin header row(s)</div><table class="table-interface-sample" role="presentation"><thead><tr><th>Assignment</th><th>Due date</th><th>Points</th></tr></thead><tbody><tr><td>Essay</td><td>Jan 15</td><td>25</td></tr><tr><td>Quiz</td><td>Jan 22</td><td>10</td></tr></tbody></table></div><figcaption><p><strong>Create:</strong> Insert a simple table, place the column labels in the first row, and open Table properties (sometimes called Table options). Under Row, use Pin header row(s) when available.</p><p><strong>Check:</strong> Pinning helps keep headers visible but does not by itself guarantee semantic header associations. Test with a screen reader and check the accessibility of any exported PDF or Word document.</p></figcaption></figure><figure class="lesson-media"><h4>4. Bruin Learn (Canvas)</h4><div aria-hidden="true" class="table-interface"><div class="table-interface-bar">Table &gt; Table</div><div class="table-interface-bar table-interface-path">Cell properties &gt; Cell type: Header cell</div><table class="table-interface-sample" role="presentation"><thead><tr><th>Assignment</th><th>Due date</th><th>Points</th></tr></thead><tbody><tr><td>Essay</td><td>Jan 15</td><td>25</td></tr><tr><td>Quiz</td><td>Jan 22</td><td>10</td></tr></tbody></table></div><figcaption><p><strong>Create:</strong> In the Rich Content Editor, insert a table using the Table menu. Select the header cells and open Cell properties. Set Cell type to Header cell and Scope to Column or Row as appropriate, if available.</p><p><strong>Check:</strong> Use the Rich Content Editor Accessibility Checker. Check the HTML editor for th elements with scope="col" or scope="row" and verify header announcements with a screen reader.</p></figcaption></figure></div></section>
+<section id="examples" tabindex="-1"><h2>Before and after</h2><p>These are real HTML tables, not images. Use your screen reader's table navigation commands to compare how the same data is announced. With NVDA or JAWS, use T in browse or virtual cursor mode to locate a table, then Ctrl + Alt + arrow keys to move between cells. Tab reaches the labeled example regions, not individual data cells.</p>
+<div class="examples table-examples"><div class="avoid"><h3>Instead of this</h3><p>This intentionally flawed example uses ordinary data cells for every cell, including the visually bold headings.</p><div aria-label="Before table example" class="table-scroll" role="region" tabindex="0"><table><caption>Course assignments — before</caption><tbody><tr><td>Assignment</td><td>Due date</td><td>Points</td></tr><tr><td>Essay</td><td>Jan 15</td><td>25</td></tr><tr><td>Quiz</td><td>Jan 22</td><td>10</td></tr></tbody></table></div><p>Without header associations, a screen reader may announce Essay, Jan 15, 25 without announcing the top row items, leaving the user without the context needed to understand the values.</p></div>
+<div class="preferred"><h3>Try this</h3><p>The same data uses a caption and semantic row and column headers.</p><div aria-label="After table example" class="table-scroll" role="region" tabindex="0"><table><caption>Course assignments — after</caption><thead><tr><th scope="col">Assignment</th><th scope="col">Due date</th><th scope="col">Points</th></tr></thead><tbody><tr><th scope="row">Essay</th><td>Jan 15</td><td>25</td></tr><tr><th scope="row">Quiz</th><td>Jan 22</td><td>10</td></tr></tbody></table></div><p>Screen readers can associate the assignment row headers (Essay and Quiz) and column headers (Assignment, Due date and Points) with the data cells. Exact announcements depend on the screen reader and its settings.</p></div></div></section>
+<section class="lesson-media" id="video" tabindex="-1"><h2>Watch and learn</h2><div class="media-placeholder video-placeholder">Optional video space</div><p>Video and transcript coming soon.</p></section>
+<section class="lesson-check" id="checklist" tabindex="-1"><h2>Quick checklist</h2><ul><li>Use tables for data, not layout.</li><li>Identify the appropriate headers and provide a meaningful title.</li><li>Keep the table structure simple.</li><li>Repeat header rows on subsequent pages when applicable.</li><li>Avoid using color alone to convey meaning.</li><li>Check reading order and header announcements with assistive technology.</li></ul></section>
+<section id="references" tabindex="-1"><h2>Resources</h2><p><a href="https://www.w3.org/WAI/tutorials/tables/">W3C guidance: Accessible tables</a></p></section><nav aria-label="Tutorial navigation" class="lesson-bottom"><a href="techniques.html">← All tutorials</a><a href="media.html">Next tutorial: Creating accessible media →</a></nav>
+</article></div></main>
+<!-- =======================================================
+       FOOTER
+       ======================================================= -->
+<footer>
+<div class="footer-inner">
+<p>
+        © UCLA — Digital Accessibility
+      </p>
+<a class="footer-link" href="accessibility.html">
+        Accessibility statement
+      </a>
+</div>
+</footer>
+<script defer="" src="search.js"></script>
+</body>
+</html>
