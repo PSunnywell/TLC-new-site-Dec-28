@@ -1,7 +1,6 @@
 {
   "name": "Teaching and Learning Center",
   "short_name": "TLC",
-  "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#FFFFFF",
   "theme_color": "#2774AE",
