@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Practical solutions to frustrating accessibility challenges." name="description"/>
+<title>Little-known fixes | UCLA Digital Accessibility</title>
+<link href="styles.css" rel="stylesheet"/>
+<style>
+/* Page-specific layout only; shared site design comes from styles.css. */
+.course-materials-layout { display:grid; grid-template-columns:minmax(210px, 260px) minmax(0,1fr); gap:2rem; align-items:start; }
+.course-materials-filters { border:1px solid #b7c9d6; padding:1rem; }
+.course-materials-filter-header { display:flex; align-items:center; justify-content:space-between; gap:.5rem; flex-wrap:wrap; }
+.course-filter-group { border:0; border-top:1px solid #b7c9d6; margin:1rem 0; padding:.75rem 0; min-width:0; }
+.course-filter-group legend { font-weight:bold; }
+.course-filter-option { display:flex; align-items:baseline; gap:.5rem; padding:.3rem 0; }
+.course-filter-option input { accent-color:#005587; flex-shrink:0; }
+.technique-list { display:grid; gap:1rem; }
+.technique-row { display:block; min-height:0; }
+.technique-row h3 { margin-top:0; }
+.technique-row[hidden] { display:none !important; }
+.technique-row .technique-tag { display:none !important; }
+#technique-search { margin:1rem 0; }
+.technique-search-row { display:flex; gap:.5rem; flex-wrap:wrap; }
+.technique-search-row input { flex:1; min-width:0; padding:.5rem; font:inherit; }
+#technique-search button,.course-materials-filters button { background:#005587; color:white; border:1px solid #005587; padding:.45rem .7rem; font:inherit; cursor:pointer; }
+#technique-search :focus-visible,.course-materials-filters :focus-visible,.technique-row a:focus-visible { outline:3px solid #005587; outline-offset:3px; }
+@media(max-width:700px) { .course-materials-layout { grid-template-columns:1fr; } }
+
+.technique-row a { color:inherit; text-decoration:underline; }
+.technique-row a:focus-visible { outline-color:currentColor; }
+.technique-row .technique-tag { background:transparent; color:inherit; border:1px solid currentColor; }
+/* Compact transition from hero to tutorials. */
+#main-content { padding-top: 1.5rem; }
+.techniques-back { margin: 0 0 1rem; }
+.techniques-back a { color: #005587; }
+#resources { border-top: 1px solid #2774AE; padding-top: 1rem; margin-top: 0; }
+#resources > h2 { margin: 0 0 .5rem; }
+.techniques-intro { margin: 0 0 1rem; }
+
+/* Distinguish troubleshooting from the tutorial list. */
+.fixes-section { margin-top: 3rem; }
+.fixes-callout { background:#FFF2CC; color:#222; border:1px solid #FFB81C; border-left:5px solid #FFB81C; padding:1.5rem; border-radius:10px; }
+.fixes-callout h2 { color:#003B5C; margin:0 0 .5rem; }
+.fixes-callout p { margin:.5rem 0; }
+.fixes-callout a { color:#005587; font-weight:bold; text-decoration:underline; }
+#little-known-fixes-list { margin:1.5rem 0 2rem; }
+#stuck-heading { color:#003B5C; }
+#little-known-fixes-list .resource-card { background:#fff; color:#222; border:1px solid #b7c9d6; border-left:5px solid #FFB81C; }
+#little-known-fixes-list .resource-card h3 { color:#003B5C !important; }
+#little-known-fixes-list .resource-card p { color:#222 !important; }
+#little-known-fixes-list .resource-card a:focus-visible { outline:3px solid #005587; outline-offset:3px; }
+
+#course-materials-grid .resource-card { background:#fff; color:#222; border:1px solid #b7c9d6; border-left:5px solid #FFB81C; } #course-materials-grid .resource-card h3 {color:#003B5C !important;} #course-materials-grid .resource-card p {color:#222 !important;} #course-materials-grid a:focus-visible {outline:3px solid #005587;outline-offset:3px;}</style></head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+<div class="header-inner">
+<a aria-label="UCLA Digital Accessibility home" class="site-brand" href="index.html">
+<img alt="UCLA" class="site-brand-logo" src="images/logo_UCLA_blue_boxed.png"/>
+<span class="site-brand-text">
+          Teaching and Learning Center
+          <small>Resources and support</small>
+</span>
+</a>
+<nav aria-label="Primary navigation" class="primary-nav">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="tools-and-techniques.html">Tools &amp; Techniques</a></li>
+<li><a href="training.html">Workshops &amp; Classes</a></li>
+<li><a href="policies.html">Policies &amp; Standards</a></li>
+</ul>
+</nav>
+</div>
+<div class="site-search-row">
+<search class="site-search" role="search">
+<form action="search.html" method="get">
+<label for="site-search-input">Search the site</label>
+<input autocomplete="off" id="site-search-input" name="q" placeholder="Search the site" type="search"/>
+<button type="submit">Search</button>
+</form>
+</search>
+</div>
+</header>
+<!-- =======================================================
+       HERO
+       ======================================================= -->
+<section aria-labelledby="page-title" class="hero">
+<div class="hero-inner" style="padding-bottom: 0.5rem;"><nav aria-label="Breadcrumb" class="breadcrumbs"><a href="index.html">Home</a> <span aria-hidden="true">/</span> <a href="tools-and-techniques.html">Tools &amp; Techniques</a> <span aria-hidden="true">/</span> <a href="techniques.html">Techniques</a> <span aria-hidden="true">/</span> <span aria-current="page">Little-known fixes</span></nav>
+<span class="eyebrow">Teaching and Learning Center Digital Accessibility</span>
+<br/>
+<h1 id="page-title" style="padding-top: 0.5rem;">Little-known fixes</h1>
+<p style="margin-bottom: 0;">Find practical solutions to frustrating accessibility challenges.</p>
+</div>
+</section>
+<!-- =======================================================
+       MAIN
+       ======================================================= -->
+<main id="main-content"><section aria-labelledby="resource-title" id="resources"><h2 id="resource-title">Explore little-known fixes</h2><p class="techniques-intro">Search or select a topic to find a solution.</p><form aria-label="Search fixes" id="technique-search" role="search"><label for="technique-search-input">Search fixes</label><div class="technique-search-row"><input id="technique-search-input" name="q" type="search"/><button type="submit">Search</button></div></form><div class="course-materials-layout"><aside aria-labelledby="filters-heading" class="course-materials-filters">
+<div class="course-materials-filter-header">
+<h3 id="filters-heading">Filters</h3>
+<button class="filter-clear-all" id="course-materials-clear-all" type="button">Clear All</button>
+</div>
+<fieldset class="course-filter-group" data-filter-group="topics"><legend>Topics</legend>
+<div class="course-filter-options"><label class="course-filter-option"><input data-filter-topic="documents" type="checkbox"/><span>Documents</span></label><label class="course-filter-option"><input data-filter-topic="keyboard" type="checkbox"/><span>Keyboard</span></label><label class="course-filter-option"><input data-filter-topic="pdf" type="checkbox"/><span>PDF</span></label><label class="course-filter-option"><input data-filter-topic="presentations" type="checkbox"/><span>Presentations</span></label><label class="course-filter-option"><input data-filter-topic="screen-readers" type="checkbox"/><span>Screen readers</span></label><label class="course-filter-option"><input data-filter-topic="structure" type="checkbox"/><span>Structure</span></label><label class="course-filter-option"><input data-filter-topic="tables" type="checkbox"/><span>Tables</span></label><label class="course-filter-option"><input data-filter-topic="testing" type="checkbox"/><span>Testing</span></label></div></fieldset></aside><div class="course-materials-results"><p id="course-materials-filter-status" role="status">6 resources shown.</p><div class="technique-list" id="course-materials-grid"><article class="resource technique-row resource-card is-dark" data-filter-tags="tables"><div><h3><a href="matrix-table.html">Can I make a grid table accessible?</a></h3><p>This type of table is also known as a pivot table, two-way table, or a matrix table. The following is an example.</p><span class="technique-tag">Tables</span></div></article><article class="resource technique-row resource-card is-dark" data-filter-tags="pdf testing documents"><div><h3><a href="fix-pdf-checker.html">My PDF passes the accessibility checker but is not accessible.</a></h3><p>A passing automated report does not establish that a PDF is usable.</p><span class="technique-tag">PDF accessibility</span></div></article><article class="resource technique-row resource-card is-dark" data-filter-tags="screen-readers testing"><div><h3><a href="fix-duplicate-announcements.html">My screen reader announces the same thing twice.</a></h3><p>A control or message is announced more than once.</p><span class="technique-tag">Screen readers</span></div></article><article class="resource technique-row resource-card is-dark" data-filter-tags="keyboard testing"><div><h3><a href="fix-missing-focus.html">My keyboard focus disappears.</a></h3><p>The current keyboard position is difficult or impossible to see.</p><span class="technique-tag">Keyboard accessibility</span></div></article><article class="resource technique-row resource-card is-dark" data-filter-tags="presentations structure"><div><h3><a href="fix-powerpoint-order.html">My PowerPoint reading order is wrong.</a></h3><p>Slide content is announced in an unexpected order.</p><span class="technique-tag">PowerPoint</span></div></article><article class="resource technique-row resource-card is-dark" data-filter-tags="tables screen-readers"><div><h3><a href="fix-table-headers.html">My accessible table still confuses screen readers.</a></h3><p>Data cells are announced without useful header context.</p><span class="technique-tag">Tables</span></div></article></div></div></div></section><p class="techniques-back"><a href="techniques.html">Back to Techniques</a></p></main>
+<!-- =======================================================
+       FOOTER
+       ======================================================= -->
+<footer>
+<div class="footer-inner">
+<p>
+        © UCLA — Digital Accessibility
+      </p>
+<a class="footer-link" href="accessibility.html">
+        Accessibility statement
+      </a>
+</div>
+</footer>
+<script defer="" src="search.js"></script>
+<script>
+    (() => {
+      const grid = document.getElementById('course-materials-grid');
+      const status = document.getElementById('course-materials-filter-status');
+      const clearAll = document.getElementById('course-materials-clear-all');
+      const checkboxes = Array.from(document.querySelectorAll('.course-filter-option input[type="checkbox"]'));
+      const cards = Array.from(grid.querySelectorAll('.resource'));
+
+      const updateFilters = () => {
+        const selected = new Set(
+          checkboxes.filter((checkbox) => checkbox.checked).map((checkbox) => checkbox.dataset.filterTopic)
+        );
+
+        const term = document.getElementById('technique-search-input').value.trim().toLowerCase();
+        let visibleCount = 0;
+
+        cards.forEach((card) => {
+          const tags = new Set((card.dataset.filterTags || '').split(/\s+/).filter(Boolean));
+          // Match any selected topic.
+          const matches = selected.size === 0 || Array.from(selected).some(topic => tags.has(topic));
+
+          const searchMatches = !term || (card.textContent + ' ' + Array.from(tags).map(t => t.replace(/^(topics|assistive|coding)-/, '').replaceAll('-', ' ')).join(' ')).toLowerCase().includes(term);
+          card.hidden = !(matches && searchMatches);
+          if (matches && searchMatches) visibleCount += 1;
+        });
+
+        const filterCount = selected.size;
+        if (filterCount === 0 && !term) {
+          status.textContent = `${cards.length} resources shown.`;
+        } else if (visibleCount === 0) {
+          status.textContent = 'No resources found. Try changing or clearing a filter.';
+        } else {
+          status.textContent = `${visibleCount} resource${visibleCount === 1 ? '' : 's'} found.`;
+        }
+      };
+
+      checkboxes.forEach((checkbox) => checkbox.addEventListener('change', updateFilters));
+
+      document.querySelectorAll('.filter-clear-group').forEach((button) => {
+        button.addEventListener('click', () => {
+          const groupName = button.dataset.clearGroup;
+          const group = document.querySelector(`.course-filter-group[data-filter-group="${CSS.escape(groupName)}"]`);
+          if (!group) return;
+          group.querySelectorAll('input[type="checkbox"]').forEach((checkbox) => {
+            checkbox.checked = false;
+          });
+          updateFilters();
+        });
+      });
+
+      clearAll.addEventListener('click', () => {
+        checkboxes.forEach((checkbox) => {
+          checkbox.checked = false;
+        });
+        document.getElementById('technique-search-input').value = '';
+        updateFilters();
+      });
+
+      const searchInput = document.getElementById('technique-search-input');
+      searchInput.value = new URLSearchParams(location.search).get('q') || '';
+      searchInput.form.addEventListener('submit', event => {
+        event.preventDefault();
+        updateFilters();
+        status.scrollIntoView({block: 'center'});
+        status.setAttribute('tabindex', '-1');
+        status.focus({preventScroll: true});
+      });
+      searchInput.addEventListener('search', updateFilters);
+      updateFilters();
+    })();
+  </script></body>
+</html>

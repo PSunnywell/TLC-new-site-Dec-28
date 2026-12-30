@@ -38,6 +38,19 @@
 #resources { border-top: 1px solid #2774AE; padding-top: 1rem; margin-top: 0; }
 #resources > h2 { margin: 0 0 .5rem; }
 .techniques-intro { margin: 0 0 1rem; }
+
+/* Distinguish troubleshooting from the tutorial list. */
+.fixes-section { margin-top: 3rem; }
+.fixes-callout { background:#FFF2CC; color:#222; border:1px solid #FFB81C; border-left:5px solid #FFB81C; padding:1.5rem; border-radius:10px; }
+.fixes-callout h2 { color:#003B5C; margin:0 0 .5rem; }
+.fixes-callout p { margin:.5rem 0; }
+.fixes-callout a { color:#005587; font-weight:bold; text-decoration:underline; }
+#little-known-fixes-list { margin:1.5rem 0 2rem; }
+#stuck-heading { color:#003B5C; }
+#little-known-fixes-list .resource-card { background:#fff; color:#222; border:1px solid #b7c9d6; border-left:5px solid #FFB81C; }
+#little-known-fixes-list .resource-card h3 { color:#003B5C !important; }
+#little-known-fixes-list .resource-card p { color:#222 !important; }
+#little-known-fixes-list .resource-card a:focus-visible { outline:3px solid #005587; outline-offset:3px; }
 </style></head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -94,60 +107,49 @@
 <button class="filter-clear-all" id="course-materials-clear-all" type="button">Clear All</button>
 </div>
 <fieldset class="course-filter-group" data-filter-group="topics"><legend>Topics</legend>
-<div class="course-filter-group-actions">
-<button class="filter-clear-group" data-clear-group="topics" type="button">Clear</button>
-</div>
 <div class="course-filter-options">
-<label class="course-filter-option"><input data-filter-topic="topics-checkers" type="checkbox"/><span>Accessibility Checkers</span></label>
-<label class="course-filter-option"><input data-filter-topic="topics-ada" type="checkbox"/><span>ADA</span></label>
-<label class="course-filter-option"><input data-filter-topic="topics-alt-text" type="checkbox"/><span>Alt Text</span></label>
-<label class="course-filter-option"><input data-filter-topic="topics-contrast" type="checkbox"/><span>Color Contrast</span></label>
-<label class="course-filter-option"><input data-filter-topic="topics-controls" type="checkbox"/><span>Controls</span></label>
-<label class="course-filter-option"><input data-filter-topic="topics-images" type="checkbox"/><span>Images</span></label>
-<label class="course-filter-option"><input data-filter-topic="topics-links" type="checkbox"/><span>Links</span></label>
-<label class="course-filter-option"><input data-filter-topic="topics-section-508" type="checkbox"/><span>Section 508</span></label>
-<label class="course-filter-option"><input data-filter-topic="topics-tables" type="checkbox"/><span>Tables</span></label>
-<label class="course-filter-option"><input data-filter-topic="topics-tools" type="checkbox"/><span>Tools</span></label>
-</div>
-</fieldset>
-<fieldset class="course-filter-group" data-filter-group="assistive-coding"><legend>Assistive Technologies</legend>
-<div class="course-filter-group-actions">
-<button class="filter-clear-group" data-clear-group="assistive-coding" type="button">Clear</button>
-</div>
-<div class="course-filter-options">
-<label class="course-filter-option"><input data-filter-topic="assistive-screen-reader" type="checkbox"/><span>Screen readers</span></label>
-<label class="course-filter-option"><input data-filter-topic="assistive-screen-magnification" type="checkbox"/><span>Screen magnification</span></label>
-<label class="course-filter-option"><input data-filter-topic="assistive-high-contrast-mode" type="checkbox"/><span>High contrast mode</span></label>
-<label class="course-filter-option"><input data-filter-topic="assistive-keyboard" type="checkbox"/><span>Keyboard Navigation</span></label>
-</div>
-</fieldset>
-<fieldset class="course-filter-group" data-filter-group="coding"><legend>Coding and Technical Topics</legend>
-<div class="course-filter-group-actions">
-<button class="filter-clear-group" data-clear-group="coding" type="button">Clear</button>
-</div>
-<div class="course-filter-options">
-<label class="course-filter-option"><input data-filter-topic="coding-css" type="checkbox"/><span>CSS</span></label>
-<label class="course-filter-option"><input data-filter-topic="coding-html" type="checkbox"/><span>HTML</span></label>
-<label class="course-filter-option"><input data-filter-topic="coding-javascript" type="checkbox"/><span>JavaScript</span></label>
-<label class="course-filter-option"><input data-filter-topic="coding-svg" type="checkbox"/><span>SVG</span></label>
-<label class="course-filter-option"><input data-filter-topic="coding-wcag" type="checkbox"/><span>WCAG 2.2</span></label>
-</div>
-</fieldset>
-<fieldset class="course-filter-group" data-filter-group="type"><legend>Resource type</legend><div class="course-filter-group-actions"><button class="filter-clear-group" data-clear-group="type" type="button">Clear</button></div><label class="course-filter-option"><input data-filter-topic="Documents" type="checkbox"/><span>Documents</span></label><label class="course-filter-option"><input data-filter-topic="Images" type="checkbox"/><span>Images</span></label><label class="course-filter-option"><input data-filter-topic="Media" type="checkbox"/><span>Media</span></label><label class="course-filter-option"><input data-filter-topic="Web-content" type="checkbox"/><span>Web content</span></label></fieldset></aside><div class="course-materials-results"><p id="course-materials-filter-status" role="status">6 resources shown.</p><div class="technique-list" id="course-materials-grid"><article class="resource technique-row resource-card is-dark" data-filter-tags="coding-html assistive-screen-reader coding-wcag Documents"><div><h3><a href="headings-and-structure.html">Headings and structure</a></h3><p>Learn to organize content with meaningful headings.</p><span class="technique-tag">Documents</span></div></article><article class="resource technique-row resource-card is-dark" data-filter-tags="topics-links coding-html assistive-screen-reader coding-wcag Web-content"><div><h3><a href="links.html">Writing meaningful links</a></h3><p>Make link destinations clear to readers.</p><span class="technique-tag">Web content</span></div></article><article class="resource technique-row resource-card is-dark" data-filter-tags="topics-alt-text topics-images coding-html assistive-screen-reader coding-wcag Images"><div><h3><a href="alt-text.html">Writing great alt text and long descriptions</a></h3><p>Writing useful alt text and long descriptions for visual content.</p><span class="technique-tag">Images</span></div></article><article class="resource technique-row resource-card is-dark" data-filter-tags="topics-tables coding-html assistive-screen-reader coding-wcag Documents"><div><h3><a href="tables.html">Accessible tables</a></h3><p>Learn to create headers and organize data tables.</p><span class="technique-tag">Documents</span></div></article><article class="resource technique-row resource-card is-dark" data-filter-tags="coding-html coding-wcag Media"><div><h3><a href="media.html">Creating accessible media</a></h3><p>Create accessible audio and video.</p><span class="technique-tag">Media</span></div></article><article class="resource technique-row resource-card is-dark" data-filter-tags="topics-controls topics-links assistive-keyboard coding-html coding-css coding-javascript coding-wcag Web-content"><div><h3><a href="keyboard-accessibility.html">Keyboard navigation</a></h3><p>Learn how to make functionality available by keyboard.</p><span class="technique-tag">Web content</span></div></article>
+<label class="course-filter-option"><input data-filter-topic="alt-text" type="checkbox"/><span>Alt text</span></label>
+<label class="course-filter-option"><input data-filter-topic="annotations" type="checkbox"/><span>Annotations</span></label>
+<label class="course-filter-option"><input data-filter-topic="bruin-learn" type="checkbox"/><span>Bruin Learn</span></label>
+<label class="course-filter-option"><input data-filter-topic="color" type="checkbox"/><span>Color</span></label>
+<label class="course-filter-option"><input data-filter-topic="data-visualizations" type="checkbox"/><span>Data visualizations</span></label>
+<label class="course-filter-option"><input data-filter-topic="documents" type="checkbox"/><span>Documents</span></label>
+<label class="course-filter-option"><input data-filter-topic="email" type="checkbox"/><span>Email</span></label>
+<label class="course-filter-option"><input data-filter-topic="fonts" type="checkbox"/><span>Fonts</span></label>
+<label class="course-filter-option"><input data-filter-topic="handwritten-notes" type="checkbox"/><span>Handwritten notes</span></label>
+<label class="course-filter-option"><input data-filter-topic="headings" type="checkbox"/><span>Headings</span></label>
+<label class="course-filter-option"><input data-filter-topic="images" type="checkbox"/><span>Images</span></label>
+<label class="course-filter-option"><input data-filter-topic="kaltura" type="checkbox"/><span>Kaltura</span></label>
+<label class="course-filter-option"><input data-filter-topic="keyboard" type="checkbox"/><span>Keyboard</span></label>
+<label class="course-filter-option"><input data-filter-topic="links" type="checkbox"/><span>Links</span></label>
+<label class="course-filter-option"><input data-filter-topic="long-descriptions" type="checkbox"/><span>Long descriptions</span></label>
+<label class="course-filter-option"><input data-filter-topic="media" type="checkbox"/><span>Media</span></label>
+<label class="course-filter-option"><input data-filter-topic="pdf" type="checkbox"/><span>PDF</span></label>
+<label class="course-filter-option"><input data-filter-topic="presentations" type="checkbox"/><span>Presentations</span></label>
+<label class="course-filter-option"><input data-filter-topic="screen-readers" type="checkbox"/><span>Screen readers</span></label>
+<label class="course-filter-option"><input data-filter-topic="social-media" type="checkbox"/><span>Social media</span></label>
+<label class="course-filter-option"><input data-filter-topic="stem" type="checkbox"/><span>STEM</span></label>
+<label class="course-filter-option"><input data-filter-topic="structure" type="checkbox"/><span>Structure</span></label>
+<label class="course-filter-option"><input data-filter-topic="tableau" type="checkbox"/><span>Tableau</span></label>
+<label class="course-filter-option"><input data-filter-topic="tables" type="checkbox"/><span>Tables</span></label>
+<label class="course-filter-option"><input data-filter-topic="tablet" type="checkbox"/><span>Tablet</span></label>
+<label class="course-filter-option"><input data-filter-topic="testing" type="checkbox"/><span>Testing</span></label>
+</div></fieldset></aside><div class="course-materials-results"><p id="course-materials-filter-status" role="status">12 resources shown.</p><div class="technique-list" id="course-materials-grid"><article class="resource technique-row resource-card is-dark" data-filter-tags="headings structure documents screen-readers bruin-learn"><div><h3><a href="headings-and-structure.html">Headings and structure</a></h3><p>Learn to organize content with meaningful headings.</p><span class="technique-tag">Documents</span></div></article><article class="resource technique-row resource-card is-dark" data-filter-tags="links documents email social-media screen-readers bruin-learn"><div><h3><a href="links.html">Writing meaningful links</a></h3><p>Make link destinations clear to readers.</p><span class="technique-tag">Web content</span></div></article><article class="resource technique-row resource-card is-dark" data-filter-tags="alt-text long-descriptions images documents presentations bruin-learn screen-readers data-visualizations"><div><h3><a href="alt-text.html">Writing great alt text and long descriptions</a></h3><p>Writing useful alt text and long descriptions for visual content.</p><span class="technique-tag">Images</span></div></article><article class="resource technique-row resource-card is-dark" data-filter-tags="tables documents structure screen-readers bruin-learn"><div><h3><a href="tables.html">Accessible tables</a></h3><p>Learn to create headers and organize data tables.</p><span class="technique-tag">Documents</span></div></article><article class="resource technique-row resource-card is-dark" data-filter-tags="media kaltura color testing bruin-learn"><div><h3><a href="media.html">Creating accessible media</a></h3><p>Create accessible audio and video.</p><span class="technique-tag">Media</span></div></article><article class="resource technique-row resource-card is-dark" data-filter-tags="keyboard testing"><div><h3><a href="keyboard-accessibility.html">Keyboard navigation</a></h3><p>Learn how to make functionality available by keyboard.</p><span class="technique-tag">Web content</span></div></article>
 
-<article class="resource technique-row resource-card is-dark" data-filter-tags="topics-contrast coding-html assistive-screen-reader coding-wcag Documents"><div><h3><a href="color-contrast.html">Color contrast</a></h3><p>Meet color contrast in all your projects!</p><span class="technique-tag">Documents</span></div></article>
+<article class="resource technique-row resource-card is-dark" data-filter-tags="color fonts images data-visualizations presentations documents testing"><div><h3><a href="color-contrast.html">Color contrast</a></h3><p>Meet color contrast in all your projects!</p><span class="technique-tag">Documents</span></div></article>
 
-<article class="resource technique-row resource-card is-dark" data-filter-tags="coding-html coding-css coding-wcag assistive-screen-reader assistive-screen-magnification Documents Web-content"><div><h3><a href="readable.html">Easy to Read Content</a></h3><p>Choose readable fonts, use built-in lists, and organize content for easier reading.</p><span class="technique-tag">Documents · Web content</span></div></article>
+<article class="resource technique-row resource-card is-dark" data-filter-tags="fonts structure headings documents presentations bruin-learn screen-readers"><div><h3><a href="readable.html">Easy to Read Content</a></h3><p>Choose readable fonts, use built-in lists, and organize content for easier reading.</p><span class="technique-tag">Documents · Web content</span></div></article>
 
-<article class="resource technique-row resource-card is-dark" data-filter-tags="topics-checkers topics-alt-text topics-contrast topics-links assistive-screen-reader assistive-keyboard Documents"><div><h3><a href="presentations.html">Create presentations everyone can use.</a></h3><p>Design, test and share accessible PowerPoint and Google Slides presentations.</p><span class="technique-tag">Documents</span></div></article>
+<article class="resource technique-row resource-card is-dark" data-filter-tags="presentations fonts color alt-text images links structure testing screen-readers keyboard"><div><h3><a href="presentations.html">Create presentations everyone can use.</a></h3><p>Design, test and share accessible PowerPoint and Google Slides presentations.</p><span class="technique-tag">Documents</span></div></article>
 
-<article class="resource technique-row resource-card is-dark" data-filter-tags="topics-checkers topics-alt-text topics-tables topics-contrast assistive-screen-reader assistive-keyboard coding-wcag Documents"><div><h3><a href="pdf.html">Create or remediate a PDF</a></h3><p>Create tagged PDFs and check accessibility using Adobe Acrobat Pro.</p><span class="technique-tag">Documents</span></div></article>
+<article class="resource technique-row resource-card is-dark" data-filter-tags="pdf documents headings structure alt-text tables color testing screen-readers keyboard"><div><h3><a href="pdf.html">Create or remediate a PDF</a></h3><p>Create tagged PDFs and check accessibility using Adobe Acrobat Pro.</p><span class="technique-tag">Documents</span></div></article>
 
-<article class="resource technique-row resource-card is-dark" data-filter-tags="topics-alt-text topics-contrast topics-tables topics-controls topics-tools assistive-screen-reader assistive-keyboard assistive-screen-magnification coding-wcag Web-content"><div><h3><a href="tableau.html">Accessible Tableau Dashboards</a></h3><p>Design accessible data visualizations, dashboard interactions and equivalent data tables.</p><span class="technique-tag">Web content</span></div></article>
+<article class="resource technique-row resource-card is-dark" data-filter-tags="tableau data-visualizations tables color fonts keyboard testing screen-readers long-descriptions"><div><h3><a href="tableau.html">Accessible Tableau Dashboards</a></h3><p>Design accessible data visualizations, dashboard interactions and equivalent data tables.</p><span class="technique-tag">Web content</span></div></article>
 
-<article class="resource technique-row resource-card is-dark" data-filter-tags="topics-alt-text topics-contrast topics-links topics-images assistive-screen-reader coding-wcag Documents Media Web-content"><div><h3><a href="email.html">Don't forget about email and social media</a></h3><p>Make emails, Slack messages and social media posts accessible with readable formatting, descriptive links and accessible media.</p></div></article>
+<article class="resource technique-row resource-card is-dark" data-filter-tags="email social-media fonts color alt-text images links media documents"><div><h3><a href="email.html">Don't forget about email and social media</a></h3><p>Make emails, Slack messages and social media posts accessible with readable formatting, descriptive links and accessible media.</p></div></article>
 
-</div></div></div></section><section aria-labelledby="fixes-title"><div class="section-heading"><br><h2 id="fixes-title">Little-known fixes</h2></div><p>Find practical fixes for frustrating accessibility challenges.</p><p><a href="little-known-fixes.html">Explore little-known fixes</a></p><section aria-labelledby="stuck-heading" id="little-known-fixes-list" style="margin: 24px 0 40px;"><h2 id="stuck-heading">What are you stuck on?</h2><div class="technique-list"><article class="resource technique-row resource-card is-dark"><div><h3><a href="matrix-table.html">Can I make a grid table accessible?</a></h3><p>This type of table is also known as a pivot table, two-way table, or a matrix table. The following is an example.</p><span class="technique-tag">Tables</span></div></article><article class="resource technique-row resource-card is-dark"><div><h3><a href="fix-pdf-checker.html">My PDF passes the accessibility checker but is not accessible.</a></h3><p>A passing automated report does not establish that a PDF is usable.</p><span class="technique-tag">PDF accessibility</span></div></article><article class="resource technique-row resource-card is-dark"><div><h3><a href="fix-duplicate-announcements.html">My screen reader announces the same thing twice.</a></h3><p>A control or message is announced more than once.</p><span class="technique-tag">Screen readers</span></div></article><article class="resource technique-row resource-card is-dark"><div><h3><a href="fix-missing-focus.html">My keyboard focus disappears.</a></h3><p>The current keyboard position is difficult or impossible to see.</p><span class="technique-tag">Keyboard accessibility</span></div></article><article class="resource technique-row resource-card is-dark"><div><h3><a href="fix-powerpoint-order.html">My PowerPoint reading order is wrong.</a></h3><p>Slide content is announced in an unexpected order.</p><span class="technique-tag">PowerPoint</span></div></article><article class="resource technique-row resource-card is-dark"><div><h3><a href="fix-table-headers.html">My accessible table still confuses screen readers.</a></h3><p>Data cells are announced without useful header context.</p><span class="technique-tag">Tables</span></div></article></div></section></section></main>
+</div></div></div></section><section aria-labelledby="fixes-title" class="fixes-section"><div class="fixes-callout"><h2 id="fixes-title" style="margin:0">Stuck on an accessibility issue? <a href="little-known-fixes.html">Check out our little-known fixes.</a></h2></div></section>
+</main>
 <!-- =======================================================
        FOOTER
        ======================================================= -->
@@ -168,7 +170,6 @@
       const status = document.getElementById('course-materials-filter-status');
       const clearAll = document.getElementById('course-materials-clear-all');
       const checkboxes = Array.from(document.querySelectorAll('.course-filter-option input[type="checkbox"]'));
-      const groups = Array.from(document.querySelectorAll('.course-filter-group'));
       const cards = Array.from(grid.querySelectorAll('.resource'));
 
       const updateFilters = () => {
@@ -181,13 +182,8 @@
 
         cards.forEach((card) => {
           const tags = new Set((card.dataset.filterTags || '').split(/\s+/).filter(Boolean));
-          // Multiple checked boxes within the same group are OR; different groups are AND.
-          const matches = groups.every((group) => {
-            const groupSelected = checkboxes.filter((checkbox) =>
-              checkbox.checked && group.contains(checkbox)
-            );
-            return groupSelected.length === 0 || groupSelected.some((checkbox) => tags.has(checkbox.dataset.filterTopic));
-          });
+          // Match any selected topic.
+          const matches = selected.size === 0 || Array.from(selected).some(topic => tags.has(topic));
 
           const searchMatches = !term || (card.textContent + ' ' + Array.from(tags).map(t => t.replace(/^(topics|assistive|coding)-/, '').replaceAll('-', ' ')).join(' ')).toLowerCase().includes(term);
           card.hidden = !(matches && searchMatches);
