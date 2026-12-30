@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Design dashboards that make data and insights accessible to everyone." name="description"/>
+<title>Accessible Tableau Dashboards | UCLA Digital Accessibility</title>
+<link href="styles.css" rel="stylesheet"/>
+<style>
+.lesson-breadcrumb { margin:0 0 1rem; padding-bottom:1rem; border-bottom:1px solid #2774AE; }
+.lesson-breadcrumb a,.lesson-layout a { color:#005587; }
+#main-content { padding-top:1.5rem; }
+.lesson-layout { display:grid; grid-template-columns:minmax(190px,250px) minmax(0,1fr); gap:2rem; align-items:start; }
+.lesson-toc { background:#fff; border:1px solid #b7c9d6; border-top:4px solid #2774AE; padding:1rem; }
+.lesson-toc h2 { margin-top:0; font-size:1.2rem; color:#003B5C; }
+.lesson-toc ul { padding-left:1.25rem; }
+.lesson-toc li { margin:.5rem 0; }
+.lesson-body { min-width:0; }
+.lesson-body section { margin:0 0 1.5rem; padding:1rem 0; border-bottom:1px solid #b7c9d6; scroll-margin-top:1rem; }
+.lesson-body h2 { color:#003B5C; margin:0 0 .75rem; }
+.lesson-body p { margin:.5rem 0; }
+.lesson-media { margin:1rem 0; padding:1rem; background:#fff; border:1px solid #b7c9d6; }
+.media-placeholder { min-height:100px; display:grid; place-items:center; border:1px dashed #767676; color:#505050; padding:1rem; text-align:center; }
+.lesson-media figcaption { margin-top:.5rem; }
+.examples { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+.examples > div { padding:1rem; border:1px solid #b7c9d6; background:#fff; }
+.examples .preferred { background:#003B5C; color:#fff; }
+.lesson-body .lesson-check { background:#FFF2CC; padding:1rem; border:1px solid #b7c9d6; }
+.lesson-bottom { display:flex; justify-content:space-between; flex-wrap:wrap; gap:1rem; }
+.lesson-layout a:focus-visible,.lesson-breadcrumb a:focus-visible { outline:3px solid #005587; outline-offset:3px; }
+@media(max-width:750px) { .lesson-layout,.examples { grid-template-columns:1fr; } }
+</style><style> .hero-inner > p{color:#222}.lesson-body{overflow-wrap:anywhere}.pdf-step{margin:1.5rem 0;padding:1rem;background:#fff;border:1px solid #b7c9d6;border-left:4px solid #2774AE}.pdf-step h3{color:#003B5C;margin:0 0 .6rem}.pdf-path{background:#003B5C;color:#fff;padding:.65rem .8rem;font-weight:bold;margin:.6rem 0}.pdf-note{background:#FFF2CC;color:#222;padding:1rem;margin:1rem 0}.pdf-tags{border-collapse:collapse;width:100%;background:white}.pdf-tags th,.pdf-tags td{border:1px solid #b7c9d6;padding:.6rem;text-align:left;vertical-align:top}.pdf-tags thead th{background:#003B5C;color:white}.pdf-tags tbody th{color:#003B5C;background:#f5f7fa}.examples > div{min-width:0}.examples h3{color:inherit;margin-top:0}.tag-tree{background:white;color:#222;padding:.8rem;white-space:pre-wrap;overflow-wrap:anywhere;border:1px solid #b7c9d6;font-size:.9rem}.lesson-body a{text-decoration:underline}</style><style>.viz-sample{background:#fff;color:#222;padding:1rem}.viz-bar{height:1.5rem;margin:.5rem 0}.pdf-tags caption{text-align:left;font-weight:bold;padding:.5rem 0}</style><style>.tabviz{background:#fff;color:#222;border:1px solid #b7c9d6;padding:1rem;margin:1rem 0}.tabviz h4,.tabviz h5{color:#003B5C;margin:.5rem 0;font-size:1.1rem}.tabviz-tabs{display:flex;flex-wrap:wrap;gap:4px;margin-top:1rem}.tabviz [hidden]{display:none!important}.tabviz-tabs button{font:inherit;font-weight:bold;padding:.65rem 1rem;background:#f5f5f5;color:#003B5C;border:1px solid #667b89;cursor:pointer}.tabviz-tabs button[aria-selected=true]{background:#003B5C;color:white;border-bottom:4px solid #FFB81C}.tabviz :focus-visible{outline:3px solid #005587;outline-offset:3px}.tabviz-panel{border:1px solid #b7c9d6;padding:1rem}.tabviz-row{margin:.75rem 0}.tabviz-track{background:#e6edf2;height:1.5rem}.tabviz-track div{height:100%;background:#003B5C}.tabviz table{width:100%;border-collapse:collapse}.tabviz caption{text-align:left;font-weight:bold;padding:.5rem 0}.tabviz th,.tabviz td{border:1px solid #667b89;padding:.5rem;text-align:left}.tabviz thead th{background:#003B5C;color:white}</style></head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+<div class="header-inner">
+<a aria-label="UCLA Digital Accessibility home" class="site-brand" href="index.html">
+<img alt="UCLA" class="site-brand-logo" src="images/logo_UCLA_blue_boxed.png"/>
+<span class="site-brand-text">
+          Teaching and Learning Center
+          <small>Resources and support</small>
+</span>
+</a>
+<nav aria-label="Primary navigation" class="primary-nav">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="tools-and-techniques.html">Tools &amp; Techniques</a></li>
+<li><a href="training.html">Workshops &amp; Classes</a></li>
+<li><a href="policies.html">Policies &amp; Standards</a></li>
+</ul>
+</nav>
+</div>
+<div class="site-search-row">
+<search class="site-search" role="search">
+<form action="search.html" method="get">
+<label for="site-search-input">Search the site</label>
+<input autocomplete="off" id="site-search-input" name="q" placeholder="Search the site" type="search"/>
+<button type="submit">Search</button>
+</form>
+</search>
+</div>
+</header>
+<!-- =======================================================
+       HERO
+       ======================================================= -->
+<section aria-labelledby="page-title" class="hero">
+<div class="hero-inner" style="padding-bottom: 0.5rem;"><nav aria-label="Breadcrumb" class="breadcrumbs"><a href="index.html">Home</a> <span aria-hidden="true">/</span> <a href="tools-and-techniques.html">Tools &amp; Techniques</a> <span aria-hidden="true">/</span> <a href="techniques.html">Techniques</a> <span aria-hidden="true">/</span> <span aria-current="page">Accessible Tableau Dashboards</span></nav>
+<span class="eyebrow">Teaching and Learning Center Digital Accessibility</span>
+<br/>
+<h1 id="page-title" style="padding-top: 0.5rem;">Accessible Tableau Dashboards</h1>
+<p style="margin-bottom: 0;">Design dashboards that make data and insights accessible to everyone.</p>
+</div>
+</section>
+<!-- =======================================================
+       MAIN
+       ======================================================= -->
+<main id="main-content" tabindex="-1">
+<div class="lesson-layout">
+<nav aria-label="On this page" class="lesson-toc"><h2>On this page</h2><ul><li><a href="#intro">Introduction</a></li><li><a href="#why">Why it matters</a></li><li><a href="#steps">How to do it</a></li><li><a href="#examples">Examples</a></li><li><a href="#video">Watch and learn</a></li><li><a href="#checklist">Quick checklist</a></li><li><a href="#references">Resources</a></li></ul></nav>
+<article class="lesson-body"><section id="intro" tabindex="-1"><h2>Introduction</h2><p>Accessible Tableau dashboards allow students to explore data, understand trends and obtain the same meaningful information regardless of how they interact with a visualization. Plan for accessibility before building the dashboard, and test the published version.</p></section>
+<section id="why" tabindex="-1"><h2>Why it matters</h2><p>Dense visualizations, hover-only tooltips, inaccessible filters and color-only distinctions can prevent keyboard and screen reader users from accessing information. A dashboard should provide equivalent access to its data, insights and essential interactions.</p></section>
+<section id="steps" tabindex="-1"><h2>How to do it</h2>
+<div class="pdf-step"><h3>1. Make navigation and interaction accessible</h3><p>Test the published dashboard with Tab and Shift+Tab. Check that focus is visible, follows a logical order and can enter and leave the dashboard. Test Enter, Space and arrow keys where supported. Avoid interactions that depend exclusively on mouse hover; make essential tooltip information available another way.</p><p>Review the dashboard object order and test the resulting focus sequence. Where your Tableau version offers tab-order settings, use them to establish a logical order. When embedding a dashboard, give the iframe a descriptive title and provide a visible skip link before it. A skip link alone does not repair a keyboard trap inside an iframe; fix the embedded interaction or provide an equivalent accessible experience.</p><p><strong>WCAG:</strong> 2.1.1 Keyboard, 2.1.2 No Keyboard Trap, 2.4.3 Focus Order.</p></div>
+<div class="pdf-step"><h3>2. Provide equivalent data and descriptions</h3><p>Keep View Data available where supported. In supported Tableau views, Ctrl+Shift+Enter opens View Data; verify the shortcut and permissions in your published environment. Provide a supplemental HTML table with a meaningful caption and properly identified row and column headers, particularly when individual data marks are difficult to navigate.</p><p>Offer clearly labeled links or accessible tabs for the visualization and its text-only version. Provide a CSV or Excel download as an additional option, not a replacement for an accessible on-page alternative. Include the purpose, key trends, significant values and conclusions in a long description. If filters change the visualization, ensure equivalent filtered information is available.</p><div class="pdf-path">Worksheet &gt; Show Caption</div><p>Use the caption to summarize trends and insights. Test with a screen reader such as NVDA. See <a href="tables.html">Accessible tables</a> and <a href="alt-text.html">Writing alternative text</a>.</p><p><strong>WCAG:</strong> 1.1.1 Non-text Content, 1.3.1 Info and Relationships.</p><div class="tabviz" id="tabviz"><h4>Provide an alternative data view</h4><p>Choose either view to explore the same illustrative course completion data. Use Tab to reach the tabs, Left and Right Arrow to switch views, and Tab to enter the selected panel.</p><div class="tabviz-tabs" hidden role="tablist" aria-label="Course completion views"><button type="button" role="tab" id="tv-dashboard" aria-controls="tv-chart" aria-selected="true">Dashboard</button><button type="button" role="tab" id="tv-data" aria-controls="tv-table" aria-selected="false" tabindex="-1">Data table</button></div><div id="tv-chart" class="tabviz-panel" role="tabpanel" aria-labelledby="tv-dashboard" tabindex="0"><h5>Completion rate by course</h5><div role="img" aria-label="Course A 80 percent, Course B 60 percent, Course C 90 percent, Course D 75 percent."><div aria-hidden="true"><div class="tabviz-row"><span>Course A: 80%</span><div class="tabviz-track"><div style="width:80%"></div></div></div><div class="tabviz-row"><span>Course B: 60%</span><div class="tabviz-track"><div style="width:60%"></div></div></div><div class="tabviz-row"><span>Course C: 90%</span><div class="tabviz-track"><div style="width:90%"></div></div></div><div class="tabviz-row"><span>Course D: 75%</span><div class="tabviz-track"><div style="width:75%"></div></div></div></div></div></div><div id="tv-table" class="tabviz-panel" role="tabpanel" aria-labelledby="tv-data" tabindex="0"><table><caption>Course completion rates</caption><thead><tr><th scope="col">Course</th><th scope="col">Completion rate</th></tr></thead><tbody><tr><th scope="row">Course A</th><td>80%</td></tr><tr><th scope="row">Course B</th><td>60%</td></tr><tr><th scope="row">Course C</th><td>90%</td></tr><tr><th scope="row">Course D</th><td>75%</td></tr></tbody></table></div><p><strong>Key takeaway:</strong> Course C has the highest completion rate (90%), and Course B the lowest (60%), a difference of 30 percentage points.</p><p>In a published dashboard, keep both views synchronized with any filters or selections.</p></div></div>
+<div class="pdf-step"><h3>3. Choose accessible colors and labels</h3><ul><li>Normal text needs at least 4.5:1 contrast; large text needs at least 3:1.</li><li>Essential graphical objects and control indicators need 3:1 contrast against relevant adjacent colors.</li><li>Pair color with shapes, patterns, line styles or direct labels.</li><li>Use descriptive visualization titles, axis labels and units. Place data labels beside marks when practical; use callouts or leader lines if needed. Use a clear legend when direct labeling would be crowded.</li><li>Check shading, color vision simulations and grayscale. Simulations supplement rather than replace contrast measurements.</li></ul><p>See <a href="color-contrast.html">Color contrast</a> for tools and examples.</p><p><strong>WCAG:</strong> 1.4.1 Use of Color, 1.4.3 Contrast (Minimum), 1.4.11 Non-text Contrast, 2.4.6 Headings and Labels.</p></div>
+<div class="pdf-step"><h3>4. Make the dashboard comfortable to read</h3><p>Use a clear sans serif font, preferably at least 12 pt (16 CSS px) as a design starting point. Avoid all-capital labels and provide adequate padding and white space. Test at 200% browser zoom and with a narrower window; check for clipped, overlapping or disappearing text. Test text spacing where applicable.</p><div class="pdf-path">Marks card &gt; Label &gt; Allow labels to overlap other marks (unchecked)</div><p>Use leader lines or simplify labels if they collide. Make clickable targets at least 24 by 24 CSS pixels or meet the spacing or other exceptions in WCAG 2.5.8. Increase mark size or adjust axes as needed.</p><p><strong>WCAG:</strong> 1.4.4 Resize Text, 1.4.12 Text Spacing, 2.5.8 Target Size (Minimum). White space is also a useful design practice; 1.4.8 is Level AAA.</p></div>
+<div class="pdf-step"><h3>5. Reduce complexity and motion</h3><p>Consider limiting dashboards to three or four worksheets and reducing dense views with aggregation or grouping. The checklist recommends reviewing views with more than 1,000 marks; rendering thresholds vary by Tableau version and configuration, and mark count alone does not establish WCAG conformance. Test the actual published view and provide equivalent data access.</p><div class="pdf-path">Right-click a field &gt; Create &gt; Group &gt; Select members &gt; Group</div><p>Consider removing unnecessary detail fields from the Marks card or choosing a simpler chart. Avoid unnecessary animation. Provide pause, stop or hide controls for moving or auto-updating content where required. For dynamic updates, expose meaningful status messages to assistive technology where appropriate; do not announce every animation frame.</p><p><strong>WCAG:</strong> 2.2.2 Pause, Stop, Hide.</p></div>
+<div class="pdf-step"><h3>6. Review the published experience</h3><p>Use descriptive link text, test keyboard and screen reader access, verify zoom and contrast, and confirm that alternative data is current. Provide a way to report accessibility barriers on the page hosting the visualization.</p><p>See <a href="links.html">Writing meaningful links</a> and <a href="keyboard-accessibility.html">Keyboard accessibility</a>. For UCLA accessibility assistance, use the <a href="contact.html">accessibility team contact page</a>.</p><p><strong>WCAG:</strong> 2.4.4 Link Purpose (In Context).</p></div></section>
+<section id="examples" tabindex="-1"><h2>Before and after</h2><p>These simplified dashboard illustrations use fictional course completion data. The improved example provides direct labels and an equivalent data table.</p><div class="examples"><div class="avoid"><h3>Instead of this</h3><div class="viz-sample"><p><strong>Completion</strong></p><div aria-hidden="true" class="viz-bar" style="width:80%;background:#a51c30"></div><div aria-hidden="true" class="viz-bar" style="width:60%;background:#17643a"></div><p>Red = Course A; green = Course B. Values available only on hover (illustration).</p></div><p>Color alone identifies the bars, and the values are not directly available.</p></div><div class="preferred"><h3>Try this</h3><div class="viz-sample"><p><strong>Course completion rates (%)</strong></p><p>Course A: 80%</p><div aria-hidden="true" class="viz-bar" style="width:80%;background:#003B5C"></div><p>Course B: 60%</p><div aria-hidden="true" class="viz-bar" style="width:60%;background:#003B5C"></div></div><p>Direct labels communicate both the category and value without relying on color or hover.</p></div></div><figure class="lesson-media"><h3>Provide a text-only alternative</h3><p>Course A has a completion rate 20 percentage points higher than Course B.</p><table class="pdf-tags"><caption>Course completion rates for the example dashboard</caption><thead><tr><th scope="col">Course</th><th scope="col">Completion rate</th></tr></thead><tbody><tr><th scope="row">Course A</th><td>80%</td></tr><tr><th scope="row">Course B</th><td>60%</td></tr></tbody></table><figcaption>Offer the visualization and its equivalent data table together, or provide clearly labeled navigation between them.</figcaption></figure></section>
+<section class="lesson-media" id="video" tabindex="-1"><h2>Watch and learn</h2><div class="media-placeholder">Instructional video space</div><p>Video and transcript coming soon.</p></section>
+<section class="lesson-check" id="checklist" tabindex="-1"><h2>Quick checklist</h2><ul><li>All essential interactions work with a keyboard; focus is visible and logical, with no traps.</li><li>Data tables, downloads and meaningful descriptions provide equivalent information.</li><li>Text and essential graphics meet contrast requirements; color is not the only cue.</li><li>Titles, axes, units and data labels are descriptive.</li><li>Text remains readable at 200% zoom and labels do not overlap.</li><li>Targets are adequately sized and motion can be controlled where required.</li><li>Dashboard complexity is manageable and published views are tested with assistive technology.</li><li>Links are descriptive and accessibility support is available.</li></ul></section>
+<section id="references" tabindex="-1"><h2>Resources</h2><ul><li><a href="https://help.tableau.com/current/pro/desktop/en-us/accessibility.htm">Tableau accessibility guidance</a></li><li><a href="https://www.w3.org/TR/WCAG22/">WCAG 2.2</a></li><li><a href="https://webaim.org/resources/contrastchecker/bookmarklet">WebAIM contrast checker bookmarklet</a></li><li><a href="https://www.lisagaudette.com/Projects/Colours/contrast_matrix.html">Colour Contrast Matrix Generator</a></li><li><a href="https://chromewebstore.google.com/detail/ffmdflnkahdfgkhneidigopdlokgipki">Colorblindness Emulator</a></li></ul><h3>Check in grayscale</h3><p>macOS: System Settings &gt; Accessibility &gt; Display &gt; Color Filters &gt; Grayscale.</p><p>Windows: Windows key + U &gt; Color filters &gt; On &gt; Grayscale. Menu names may vary by version.</p><p>Adapted from the UCLA Teaching and Learning Center Data Viz Checklist.</p></section><nav aria-label="Tutorial navigation" class="lesson-bottom"><a href="techniques.html">← All tutorials</a></nav>
+</article></div></main>
+<!-- =======================================================
+       FOOTER
+       ======================================================= -->
+<footer>
+<div class="footer-inner">
+<p>
+        © UCLA — Digital Accessibility
+      </p>
+<a class="footer-link" href="accessibility.html">
+        Accessibility statement
+      </a>
+</div>
+</footer>
+<script defer="" src="search.js"></script>
+<script>(()=>{const root=document.getElementById('tabviz');const list=root.querySelector('[role=tablist]');const tabs=[...list.querySelectorAll('[role=tab]')];function select(i,focus=false){tabs.forEach((t,j)=>{t.setAttribute('aria-selected',String(i===j));t.tabIndex=i===j?0:-1;document.getElementById(t.getAttribute('aria-controls')).hidden=i!==j;});if(focus)tabs[i].focus();}tabs.forEach((t,i)=>{t.addEventListener('click',()=>select(i));t.addEventListener('keydown',e=>{let n;if(e.key==='ArrowRight')n=(i+1)%tabs.length;else if(e.key==='ArrowLeft')n=(i+tabs.length-1)%tabs.length;else if(e.key==='Home')n=0;else if(e.key==='End')n=tabs.length-1;else return;e.preventDefault();select(n,true);});});select(0);list.hidden=false;})();</script></body>
+</html>
