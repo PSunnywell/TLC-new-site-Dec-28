@@ -20,12 +20,16 @@
 .lesson-body section { margin:0 0 1.5rem; padding:1rem 0; border-bottom:1px solid #b7c9d6; scroll-margin-top:1rem; }
 .lesson-body h2 { color:#003B5C; margin:0 0 .75rem; }
 .lesson-body p { margin:.5rem 0; }
+.lesson-body #video {
+  border: none;
+}
 .lesson-media { margin:1rem 0; padding:1rem; background:#fff; border:1px solid #b7c9d6; }
 .media-placeholder { min-height:100px; display:grid; place-items:center; border:1px dashed #767676; color:#505050; padding:1rem; text-align:center; }
 .lesson-media figcaption { margin-top:.5rem; }
 .examples { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
 .examples > div { padding:1rem; border:1px solid #b7c9d6; background:#fff; }
 .examples .preferred { background:#003B5C; color:#fff; }
+#examples .examples > div.avoid { background:#fff; color:#000; border:4px solid #003B5C !important; }
 .lesson-body .lesson-check { background:#FFF2CC; padding:1rem; border:1px solid #b7c9d6; }
 .lesson-bottom { display:flex; justify-content:space-between; flex-wrap:wrap; gap:1rem; }
 .lesson-layout a:focus-visible,.lesson-breadcrumb a:focus-visible { outline:3px solid #005587; outline-offset:3px; }
@@ -185,25 +189,23 @@
 </section>
 
 <section class="lesson-media" id="video">
-
   <h2>Watch and learn</h2>
 
-  <div class="video-container">
+ <div class="video-container">
     <iframe
-      src="https://www.youtube-nocookie.com/embed/rWnVsU8VYy4"
-      title="Instructional accessibility video"
-      allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+     src="https://www.youtube.com/embed/rWnVsU8VYy4" title="Digital Accessibility at UCLA: Headings" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen> title="Addings headings to your documents"
       allowfullscreen
       loading="lazy">
     </iframe>
   </div>
 
-  <p>
-    <a href="https://youtu.be/rWnVsU8VYy4">
-      Watch this video on YouTube
-    </a>
-  </p>
-
+  <p>Video transcript:</p>
+  <p>0:01 second: Digital Accessibility: Heading Structure Headings are the framework of accessible   documents and course sites. They give content  a clear outline that screen readers can use</p> 
+<p>0:11 seconds: to move through a page, and they make it easier  for everyone to scan and understand information.  In Bruin Learn, Word, or Google Docs, always  use the built-in heading styles — not just</p>  
+<p>0:21 seconds: bold or bigger fonts. Use a single Heading 1  for the title, Heading 2 for main sections,</p>  
+<p>0:28 seconds: and Heading 3 for subsections. Keeping  the heading structure organized ensures your content works with assistive technology,  allows for interactive features such as a table</p>  
+<p>0:38 seconds: of contents, and displays consistently  across devices including mobile and tablets.</p> 
+<p>0:45 seconds: Notice how Google docs uses Heading  structure to create the Table of Contents.  Headings make your materials easier to read,  easier to navigate, and more accessible.</p>
 </section>
 
 <section class="lesson-check" id="checklist"><h2>Quick checklist</h2><ul><li>Map out your document structure.</li><li>Apply heading styles in logical order starting with h1, ending with h6, and not skipping levels.</li><li>Check the heading outline in your application.</li><li>Visual headings have semantic heading markup.</li><li>Each heading describes its section.</li></ul><p>These checks are a starting point, not a complete accessibility evaluation.</p></section>
