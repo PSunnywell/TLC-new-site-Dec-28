@@ -17,15 +17,20 @@
 .lesson-toc ul { padding-left:1.25rem; }
 .lesson-toc li { margin:.5rem 0; }
 .lesson-body { min-width:0; }
-.lesson-body section { margin:0 0 1.5rem; padding:1rem 0; border-bottom:1px solid #b7c9d6; scroll-margin-top:1rem; }
+.lesson-body section { margin:0 0 1.5rem; padding:1rem 0; border-bottom:2px solid #003B5C; scroll-margin-top:1rem; }
 .lesson-body h2 { color:#003B5C; margin:0 0 .75rem; }
 .lesson-body p { margin:.5rem 0; }
-.lesson-media { margin:1rem 0; padding:1rem; background:#fff; border:1px solid #b7c9d6; }
+.lesson-media { margin:1rem 0; padding:1rem; background:#fff; border:2px solid #003B5C; }
 .media-placeholder { min-height:100px; display:grid; place-items:center; border:1px dashed #767676; color:#505050; padding:1rem; text-align:center; }
 .lesson-media figcaption { margin-top:.5rem; }
 .examples { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
 .examples > div { padding:1rem; border:1px solid #b7c9d6; background:#fff; }
-.examples .preferred { background:#003B5C; color:#fff; }
+.examples .preferred { background:#003B5C; color:#fff; border:4px solid #003B5C; }
+.lesson-body .examples > div.avoid { background:#fff; color:#000; border:4px solid #003B5C !important; }
+.lesson-body #video { border:none; }
+.lesson-body { color:#000; }
+.hero-inner > p { color:#000; }
+.lesson-media img { display:block; max-width:100%; height:auto; margin:0; }
 .lesson-body .lesson-check { background:#FFF2CC; padding:1rem; border:1px solid #b7c9d6; }
 .lesson-bottom { display:flex; justify-content:space-between; flex-wrap:wrap; gap:1rem; }
 .lesson-layout a:focus-visible,.lesson-breadcrumb a:focus-visible { outline:3px solid #005587; outline-offset:3px; }
@@ -81,9 +86,50 @@
 <article class="lesson-body">
 <section id="intro"><h2>Introduction</h2><p>Links are a small design decision that can make a significant difference in accessibility. A descriptive link tells users where it will take them or what will happen when they activate it.</p><p>Links connect students to readings, assignments, websites, videos, course resources, and other information. The words you choose for a hyperlink are known as link text.</p></section>
 <section id="why"><h2>Why it matters</h2><p>This is especially important for people who use screen readers. Rather than reading an entire document from beginning to end, a screen-reader user may navigate directly from one link to another or generate a list of the links contained in a document. When links are presented outside their surrounding context, a list such as <em>click here, read more, learn more,</em> and <em>more information</em> provides very little useful information.</p><div class="examples"><div class="avoid"><h3>Generic link names</h3><ul><li>Click here</li><li>Read more</li><li>Learn more</li><li>More information</li></ul></div><div class="preferred"><h3>Descriptive link names</h3><ul><li>Download the Course Syllabus (Word)</li><li>Review the Final Project Instructions</li><li>Visit the TLC Digital Accessibility Resources</li><li>Register for the Accessibility Workshop</li></ul></div></div><p>The purpose of each link is immediately apparent. Descriptive link text benefits other readers as well because it makes a document easier to scan and helps students locate resources quickly.</p></section>
-<section id="steps"><h2>How to do it</h2><ol><li>Identify the destination or action of the link.</li><li>Use descriptive text that names the resource or action.</li><li>Avoid vague phrases and long, exposed URLs when meaningful link text can be used instead.</li><li>Check that each link makes sense out of context.</li></ol><h3>Avoid using the URL as the link text</h3><p>Long web addresses can also create accessibility and readability problems when they are placed directly into the body of a document.</p><div class="examples"><div class="avoid"><h4>Instead of this</h4><p class="sample-link">https://www.example.edu/teaching/resources/accessibility/documents</p></div><div class="preferred"><h4>Try this</h4><p class="sample-link">Review the Accessible Documents Guide</p></div></div><p>A descriptive link is easier to read, easier to remember, and more useful when encountered independently.</p><p>There are situations in which displaying the full URL may be appropriate—for example, when a document will be printed and readers will need the web address. For primarily digital documents, however, descriptive link text is usually the better choice.</p><h3>Include useful information in the link text</h3><p>When appropriate, tell students what they are opening or downloading.</p><p>For example:</p><ul><li>Download the Accessible Documents Checklist (PDF)</li><li>Download the Assignment Template (Word)</li></ul><p>Including the file type can help students know what to expect before opening or downloading the resource.</p><p>The same principle applies when the link performs an action. Link text such as “Register for the Workshop,” “Email the Course Instructor,” or “Download the Syllabus” communicates both the purpose and expected result.</p><h3>Keep link text concise</h3><p>Descriptive does not mean excessively long. The goal is to provide enough information to understand the purpose of the link without turning an entire paragraph into a hyperlink.</p><div class="examples"><div class="avoid"><h4>Instead of this</h4><p>Click here if you would like to review all of the instructions and requirements for the assignment that is due during Week 3</p></div><div class="preferred"><h4>Try this</h4><p>Review the Week 3 Assignment Instructions</p></div></div><p>Aim for link text that is specific, concise, and meaningful when read independently.</p></section>
-<section id="examples"><h2>Before and After</h2><figure class="lesson-media"><img alt="Two versions of a Week 4 course page. The first uses click here, read more, and click here. The second uses Download the Course Syllabus (PDF), View Week 4 Assignment Instructions, and Review the Accessibility Checklist. Each descriptive link communicates its purpose independently." height="780" src="meaningful-links-example.png" style="display:block;width:100%;height:auto;" width="1440"/><figcaption>Descriptive links make content easier to navigate, scan and understand.</figcaption></figure><p>These examples are instructional text, not active links.</p><div class="examples"><div class="avoid"><h3>Instead of this</h3><p>To review the assignment requirements, <span class="sample-link">click here</span>.</p></div><div class="preferred"><h3>Try this</h3><p><span class="sample-link">Review the Final Project Assignment Requirements</span>.</p></div></div><p>The words <em>click here</em> provide no information about the destination. A more accessible approach incorporates the destination into the link itself.</p></section>
-<section class="lesson-media" id="video"><h2>Watch and learn</h2><div class="media-placeholder video-placeholder">Optional video space</div><p>Video and transcript coming soon.</p></section>
+<section id="steps"><h2>How to do it</h2><ol><li>Identify the destination or action of the link.</li><li>Use descriptive text that names the resource or action.</li><li>Avoid vague phrases and long, exposed URLs when meaningful link text can be used instead.</li><li>Check that each link makes sense out of context.</li></ol><h3>Avoid using the URL as the link text</h3><p>Long web addresses can also create accessibility and readability problems when they are placed directly into the body of a document.</p><div class="examples"><div class="avoid"><h4>Instead of this</h4><p class="sample-link">https://www.example.edu/teaching/resources/accessibility/documents</p></div><div class="preferred"><h4>Try this</h4><p class="sample-link">Review the Accessible Documents Guide</p></div></div><p>A descriptive link is easier to read, easier to remember, and more useful when encountered independently.</p><p>There are situations in which displaying the full URL may be appropriate—for example, when a document will be printed and readers will need the web address. For primarily digital documents, however, descriptive link text is usually the better choice.</p><h3>Include useful information in the link text</h3><p>When appropriate, tell students what they are opening or downloading.</p><p>For example:</p><ul>
+  <li class="sample-link">Download the Accessible Documents Checklist (PDF)</li>
+<li class="sample-link">Download the Assignment Template (Word)</li></ul><p>Including the file type can help students know what to expect before opening or downloading the resource.</p><p>The same principle applies when the link performs an action. Link text such as “Register for the Workshop,” “Email the Course Instructor,” or “Download the Syllabus” communicates both the purpose and expected result.</p><h3>Keep link text concise</h3><p>Descriptive does not mean excessively long. The goal is to provide enough information to understand the purpose of the link without turning an entire paragraph into a hyperlink. Note: The underlined text shown below is illustrative, not active links.</p><div class="examples"><div class="avoid"><h4>Instead of this</h4><span class="sample-link">Click here</span> if you would like to review all of the instructions and requirements for the assignment that is due during Week 3</p></div><div class="preferred"><h4>Try this</h4><p class="sample-link">Review the Week 3 Assignment Instructions</p></div></div><p>Aim for link text that is specific, concise, and meaningful when read independently.</p></section>
+<section id="examples"><h2>Before and After</h2><p>Compare these two versions of a Week 4 course page. Note: The underlined text shown below is illustrative, not active links.</p>
+<div class="examples">
+  <div class="avoid">
+    <h3>Before — vague links</h3>
+    <p><strong>Week 4: Course materials</strong></p>
+    <p class="sample-link">Click here</p>
+    <p class="sample-link">Read more</p>
+    <p class="sample-link">Click here</p>
+    <h4>What's wrong?</h4>
+    <p>The link text does not identify the destinations.</p>
+  </div>
+  <div class="preferred">
+    <h3>After — meaningful links</h3>
+    <p><strong>Week 4: Course materials</strong></p>
+    <p class="sample-link">Download the Course Syllabus (PDF)</p>
+    <p class="sample-link">View Week 4 Assignment Instructions</p>
+    <p class="sample-link">Review the Accessibility Checklist</p>
+    <h4>What's improved?</h4>
+    <p>Each link clearly communicates its purpose.</p>
+  </div>
+</div>
+<p>Descriptive links make content easier to navigate, scan and understand.</p><div class="examples"><div class="avoid"><h3>Instead of this</h3><p>To review the assignment requirements, <span class="sample-link">click here</span>.</p></div><div class="preferred"><h3>Try this</h3><p><span class="sample-link">Review the Final Project Assignment Requirements</span>.</p></div></div><p>The words <em>click here</em> provide no information about the destination. A more accessible approach incorporates the destination into the link itself.</p></section>
+
+<section class="lesson-media" id="video">
+  <h2>Watch and learn</h2>
+  <div class="video-container">
+    <iframe
+      src="https://www.youtube.com/embed/-HPjOcj2IYU" title="Writing descriptive links" allowfullscreen
+      loading="lazy">
+           </iframe>
+  </div>
+
+  <p>Video transcript:</p>
+  <p>0:02 seconds: Accessibility and Instruction: Descriptive Links Descriptive links make your materials  easier to navigate and more accessible.</p> 
+<p>0:10 seconds: Avoid vague phrases like  “click here” or “learn more.”</p> 
+<p>0:18 seconds: Instead, write links that describe  the destination — for example,</p>  
+<p>0:23 seconds: Visit the TLC Accessibility Resources page. In digital materials, clear link text helps</p>  
+<p>0:30 seconds: screen readers identify where each link goes. For printed materials, include the full web   address, or shorten long URLs with  a tool such as TinyURL or Bitly.</p>
+</section>
+
+
 <section class="lesson-check" id="checklist"><h2>Quick checklist</h2><ul><li>Identify the destination or action of the link.</li><li>Use descriptive text that names the resource or action.</li><li>Avoid vague phrases and long, exposed URLs when meaningful link text can be used instead.</li><li>Check that each link makes sense out of context.</li><li>Distinguish links that lead to different destinations.</li><li>Include file types or expected actions when useful.</li><li>Keep link text concise.</li></ul></section>
 <section id="references"><h2>Resources</h2><p><a href="https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html">W3C guidance: Writing meaningful links</a></p></section><nav aria-label="Tutorial navigation" class="lesson-bottom"><a href="techniques.html">← All tutorials</a><a href="alt-text.html">Next tutorial: Writing alternative text →</a></nav></article></div></main>
 <!-- =======================================================

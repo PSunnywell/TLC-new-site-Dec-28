@@ -1,0 +1,325 @@
+WEBVTT
+
+1
+00:00:00.366 --> 00:00:01.650
+<font color=#000000FF>This video is to</font>
+
+2
+00:00:01.650 --> 00:00:02.566
+<font color=#000000FF>introduce you</font>
+
+3
+00:00:02.566 --> 00:00:03.333
+<font color=#000000FF>to the WebAIM</font>
+
+4
+00:00:03.333 --> 00:00:06.100
+<font color=#000000FF>contrast checker bookmarklet.</font>
+
+5
+00:00:06.100 --> 00:00:07.766
+<font color=#000000FF>It's a great little tool</font>
+
+6
+00:00:07.766 --> 00:00:10.016
+<font color=#000000FF>that is so easy to use,</font>
+
+7
+00:00:10.016 --> 00:00:11.300
+<font color=#000000FF>and it can be used on</font>
+
+8
+00:00:11.300 --> 00:00:13.616
+<font color=#000000FF>any content that you create.</font>
+
+9
+00:00:13.616 --> 00:00:16.450
+<font color=#000000FF>That means documents, slides,</font>
+
+10
+00:00:16.450 --> 00:00:20.250
+<font color=#000000FF>data visualizations, graphics, websites.</font>
+
+11
+00:00:21.450 --> 00:00:23.966
+<font color=#000000FF>I'm on the WebAIM</font>
+
+12
+00:00:23.966 --> 00:00:24.733
+<font color=#000000FF>website.</font>
+
+13
+00:00:24.733 --> 00:00:27.166
+<font color=#000000FF>It's WebAIM.org</font>
+
+14
+00:00:27.166 --> 00:00:29.533
+<font color=#000000FF>forward slash resources,</font>
+
+15
+00:00:29.533 --> 00:00:32.416
+<font color=#000000FF>forward slash contrast checker.</font>
+
+16
+00:00:32.416 --> 00:00:35.416
+<font color=#000000FF>Forward slash bookmarklet.</font>
+
+17
+00:00:35.566 --> 00:00:37.016
+<font color=#000000FF>Scroll down on the page</font>
+
+18
+00:00:37.016 --> 00:00:38.650
+<font color=#000000FF>and you should see a section</font>
+
+19
+00:00:38.650 --> 00:00:40.533
+<font color=#000000FF>Quick installation.</font>
+
+20
+00:00:40.533 --> 00:00:43.250
+<font color=#000000FF>Below it is a button contrast checker.</font>
+
+21
+00:00:43.250 --> 00:00:44.016
+<font color=#000000FF>Select</font>
+
+22
+00:00:44.016 --> 00:00:47.450
+<font color=#000000FF>that and drag it up to your browser bar.</font>
+
+23
+00:00:47.850 --> 00:00:49.616
+<font color=#000000FF>When you see the vertical bar,</font>
+
+24
+00:00:49.616 --> 00:00:51.333
+<font color=#000000FF>release it.</font>
+
+25
+00:00:51.333 --> 00:00:54.216
+<font color=#000000FF>I am demonstrating this on Chrome</font>
+
+26
+00:00:54.216 --> 00:00:55.566
+<font color=#000000FF>and that's the browser</font>
+
+27
+00:00:55.566 --> 00:00:58.166
+<font color=#000000FF>I recommend for the tool.</font>
+
+28
+00:00:58.166 --> 00:00:59.133
+<font color=#000000FF>You'll immediately</font>
+
+29
+00:00:59.133 --> 00:01:00.650
+<font color=#000000FF>see Contrast Checker</font>
+
+30
+00:01:00.650 --> 00:01:02.966
+<font color=#000000FF>appears in your browser bar.</font>
+
+31
+00:01:02.966 --> 00:01:05.616
+<font color=#000000FF>To use it, select it.</font>
+
+32
+00:01:05.616 --> 00:01:08.366
+<font color=#000000FF>You'll see a pop up, and on the left side</font>
+
+33
+00:01:08.366 --> 00:01:09.700
+<font color=#000000FF>it will say foreground</font>
+
+34
+00:01:09.700 --> 00:01:11.366
+<font color=#000000FF>on the right background.</font>
+
+35
+00:01:11.366 --> 00:01:14.850
+<font color=#000000FF>Each of those has a box labeled picker.</font>
+
+36
+00:01:17.016 --> 00:01:17.850
+<font color=#000000FF>To use the</font>
+
+37
+00:01:17.850 --> 00:01:19.133
+<font color=#000000FF>tool,</font>
+
+38
+00:01:19.133 --> 00:01:21.933
+<font color=#000000FF>select picker, you'll see an eyedropper.</font>
+
+39
+00:01:21.933 --> 00:01:23.216
+<font color=#000000FF>Select that.</font>
+
+40
+00:01:23.216 --> 00:01:24.366
+<font color=#000000FF>And now you're ready to</font>
+
+41
+00:01:24.366 --> 00:01:25.650
+<font color=#000000FF>choose your colors.</font>
+
+42
+00:01:25.650 --> 00:01:26.650
+<font color=#000000FF>I'm going to go over</font>
+
+43
+00:01:26.650 --> 00:01:28.133
+<font color=#000000FF>to click installation</font>
+
+44
+00:01:28.133 --> 00:01:31.133
+<font color=#000000FF>and choose this red.</font>
+
+45
+00:01:32.700 --> 00:01:33.333
+<font color=#000000FF>And you see</font>
+
+46
+00:01:33.333 --> 00:01:37.133
+<font color=#000000FF>it appears in the foreground picker box.</font>
+
+47
+00:01:37.566 --> 00:01:38.300
+<font color=#000000FF>And then</font>
+
+48
+00:01:38.300 --> 00:01:40.333
+<font color=#000000FF>I'm going to choose the background.</font>
+
+49
+00:01:40.333 --> 00:01:42.416
+<font color=#000000FF>But it's already defaulted to white.</font>
+
+50
+00:01:42.416 --> 00:01:44.966
+<font color=#000000FF>So really you don't have to.</font>
+
+51
+00:01:44.966 --> 00:01:47.450
+<font color=#000000FF>But for sake of demonstration</font>
+
+52
+00:01:47.450 --> 00:01:50.016
+<font color=#000000FF>I will choose it the eyedropper,</font>
+
+53
+00:01:50.016 --> 00:01:53.016
+<font color=#000000FF>And then simply choose the white.</font>
+
+54
+00:01:53.416 --> 00:01:56.483
+<font color=#000000FF>And you see it passes on all levels.</font>
+
+55
+00:01:56.500 --> 00:01:58.250
+<font color=#000000FF>It passes on normal text</font>
+
+56
+00:01:58.250 --> 00:02:01.766
+<font color=#000000FF>which is below 18 point, large text</font>
+
+57
+00:02:01.816 --> 00:02:04.950
+<font color=#000000FF>above 18 point and non text elements.</font>
+
+58
+00:02:04.966 --> 00:02:08.016
+<font color=#000000FF>So that would be graphics and it passes</font>
+
+59
+00:02:08.016 --> 00:02:09.300
+<font color=#000000FF>with a pretty high score</font>
+
+60
+00:02:09.300 --> 00:02:12.616
+<font color=#000000FF>of 6.24 to 1 ratio.</font>
+
+61
+00:02:13.416 --> 00:02:15.933
+<font color=#000000FF>If by chance if it didn't pass</font>
+
+62
+00:02:15.933 --> 00:02:18.900
+<font color=#000000FF>say if I had a lighter red</font>
+
+63
+00:02:18.900 --> 00:02:21.016
+<font color=#000000FF>like this, you can see</font>
+
+64
+00:02:21.016 --> 00:02:22.850
+<font color=#000000FF>I just use the slider bar</font>
+
+65
+00:02:22.850 --> 00:02:26.300
+<font color=#000000FF>and I have a different pink color</font>
+
+66
+00:02:26.416 --> 00:02:29.416
+<font color=#000000FF>and it fails for the small size text.</font>
+
+67
+00:02:29.500 --> 00:02:32.733
+<font color=#000000FF>If I wanted to have a darker background,</font>
+
+68
+00:02:33.300 --> 00:02:36.300
+<font color=#000000FF>I use this slider and you could see</font>
+
+69
+00:02:36.616 --> 00:02:37.900
+<font color=#000000FF>it's still failing.</font>
+
+70
+00:02:37.900 --> 00:02:40.850
+<font color=#000000FF>I have to get pretty close to black for</font>
+
+71
+00:02:40.850 --> 00:02:41.700
+<font color=#000000FF>this pink</font>
+
+72
+00:02:41.700 --> 00:02:44.016
+<font color=#000000FF>to pass on a black background,</font>
+
+73
+00:02:44.016 --> 00:02:46.700
+<font color=#000000FF>but it's that easy to use this tool</font>
+
+74
+00:02:46.700 --> 00:02:48.650
+<font color=#000000FF>and it provides the hex value</font>
+
+75
+00:02:48.650 --> 00:02:50.933
+<font color=#000000FF>so you can take those and enter</font>
+
+76
+00:02:50.933 --> 00:02:52.533
+<font color=#000000FF>those into different</font>
+
+77
+00:02:52.533 --> 00:02:54.733
+<font color=#000000FF>applications as well.</font>
+
+78
+00:02:54.733 --> 00:02:56.333
+<font color=#000000FF>I hope you enjoyed</font>
+
+79
+00:02:56.333 --> 00:02:57.500
+<font color=#000000FF>seeing this video,</font>
+
+80
+00:02:57.500 --> 00:02:59.100
+<font color=#000000FF>and I hope you enjoy using</font>
+
+81
+00:02:59.100 --> 00:03:00.400
+<font color=#000000FF>this great little tool.</font>
