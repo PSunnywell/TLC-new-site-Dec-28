@@ -17,20 +17,25 @@
 .lesson-toc ul { padding-left:1.25rem; }
 .lesson-toc li { margin:.5rem 0; }
 .lesson-body { min-width:0; }
-.lesson-body section { margin:0 0 1.5rem; padding:1rem 0; border-bottom:1px solid #b7c9d6; scroll-margin-top:1rem; }
+.lesson-body section { margin:0 0 1.5rem; padding:1rem 0; border-bottom:2px solid #003B5C; scroll-margin-top:1rem; }
 .lesson-body h2 { color:#003B5C; margin:0 0 .75rem; }
 .lesson-body p { margin:.5rem 0; }
-.lesson-media { margin:1rem 0; padding:1rem; background:#fff; border:1px solid #b7c9d6; }
+.lesson-media { margin:1rem 0; padding:1rem; background:#fff; 2px solid #003B5C; }
 .media-placeholder { min-height:100px; display:grid; place-items:center; border:1px dashed #767676; color:#505050; padding:1rem; text-align:center; }
 .lesson-media figcaption { margin-top:.5rem; }
 .examples { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
 .examples > div { padding:1rem; border:1px solid #b7c9d6; background:#fff; }
-.examples .preferred { background:#003B5C; color:#fff; }
+.examples .preferred { background:#003B5C; color:#fff; #003B5C; }
 .lesson-body .lesson-check { background:#FFF2CC; padding:1rem; border:1px solid #b7c9d6; }
 .lesson-bottom { display:flex; justify-content:space-between; flex-wrap:wrap; gap:1rem; }
+.examples .avoid {
+  background: #fff;
+  color: #000;
+  border: 4px solid #003B5C;
+}
 .lesson-layout a:focus-visible,.lesson-breadcrumb a:focus-visible { outline:3px solid #005587; outline-offset:3px; }
 @media(max-width:750px) { .lesson-layout,.examples { grid-template-columns:1fr; } }
-</style><style>.lesson-media img {display:block;max-width:100%;height:auto;margin:0 auto;} .alt-purpose {border-left:4px solid #2774AE;padding:0 1rem;margin:1rem 0;} .alt-note {background:#FFF2CC;color:#262626;padding:1rem;margin:1rem 0;} .examples h3 {color:inherit;margin-top:0;} .lesson-body {overflow-wrap:anywhere;}</style></head>
+</style><style>.lesson-media img {display:block;max-width:100%;height:auto;margin:0;} .alt-purpose {border-left:4px solid #2774AE;padding:0 1rem;margin:1rem 0;} .alt-note {background:#FFF2CC;color:#262626;padding:1rem;margin:1rem 0;} .examples h3 {color:inherit;margin-top:0;} .lesson-body {overflow-wrap:anywhere;}</style></head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
 <header class="site-header">
@@ -70,8 +75,6 @@
 <span class="eyebrow">Teaching and Learning Center Digital Accessibility</span>
 <br/>
 
-
-
 <h1 id="page-title" style="padding-top: 0.5rem;">Writing alternative text</h1>
 <p style="margin-bottom: 0;">Write concise, meaningful alternative text for images, charts, and other visual content.</p>
 </div>
@@ -88,10 +91,32 @@
 <section id="why"><h2>Why it matters</h2><ul><li>Visual information can create a barrier when its meaning is not available another way.</li><li>Photographs, diagrams, charts, graphs, screenshots, illustrations, shapes, and images of text can all communicate course information.</li><li>Assistive technologies cannot automatically infer the instructional meaning of graphical objects.</li><li>The goal is not simply to add alt text. Give students the information they need to understand the purpose and meaning of the visual.</li></ul></section>
 <section id="steps"><h2>How to write alt text for images</h2><h3>Context is everything!</h3><p>The same image may have different alt text depending upon where it’s used. Writing alt text is all about context. The image below may have many possible descriptions depending on whether it is used as a stand-alone image, part of a collection, a screen grab from a film, an advertisement for clothing, or in another context.</p><figure class="lesson-media"><img alt="Photograph of a man, used to illustrate how alternative text depends on context." loading="lazy" src="https://teaching.ucla.edu/wp-content/uploads/2026/12/img-of-man-for-alt-text-page.jpg"/><figcaption>Alternative text communicates the purpose or meaning of a visual object. Writing good alt text is about knowing the context of the image.</figcaption></figure><div class="alt-purpose"><h3>Ask why</h3><p>Why did I include this image? Start with the instructional purpose, not a visual inventory of everything you see.</p><h3>Ask what</h3><p>What does a student need to know about the image to understand the point I am making?</p><h3>Write for purpose</h3><p>Alt text should communicate the purpose and/or function of the object in this specific context.</p></div><div class="alt-note"><strong>Note: Avoid writing “Image of…”</strong><p>Assistive technology already communicates that the object is an image. Identifying an item as a photo may be useful when that fact adds meaningful context.</p></div></section>
 <section id="examples"><h2>Before and after</h2><p>Consider an illustration used to teach osmosis in red blood cells.</p><div class="examples"><div class="avoid"><h3>Before — vague description</h3><p>Image of blood cells.</p><p>This does not explain the scientific concept.</p></div><div class="preferred"><h3>After — meaningful description</h3><p>Three illustrations demonstrate osmosis in red blood cells: cells swell and may rupture in a hypotonic solution, retain their normal shape in an isotonic solution, and shrink in a hypertonic solution.</p><p>This communicates the instructional meaning.</p></div></div></section>
-<section id="other"><h2>What else needs alt text?</h2><h3>Images of text</h3><p>Text inside of an image, if meaningful, must also be accessible. When possible, use actual text instead of an image of text.</p><h3>Logos</h3><p>Provide alt text that identifies the brand represented by the logo.</p><h3>Buttons</h3><p>When writing alt text for buttons, the alt text should describe the action or function of the button, not what it looks like.</p><ul><li>Don’t start your alt text with “Button”.</li><li>Use clear phrases such as “Search this page,” “Save your document,” “Print this page,” or “Submit”.</li></ul><h3>Groups of images</h3><p>If multiple images form a single concept, provide a text alternative for the group. Individual images that convey additional meaningful information may also need their own alternatives.</p><figure class="lesson-media"><img alt="Three illustrations demonstrate osmosis in red blood cells: cells swell and may rupture in a hypotonic solution, retain their normal shape in an isotonic solution, and shrink in a hypertonic solution." loading="lazy" src="https://teaching.ucla.edu/wp-content/uploads/2026/12/blood-cells-for-alt-text-1024x753.jpg"/><figcaption>Example of a group of illustrations communicating one scientific concept: osmosis in red blood cells.</figcaption></figure></section>
+<section id="other"><h2>What else needs alt text?</h2><h3>Images of text</h3><p>Text inside of an image, if meaningful, must also be accessible. When possible, use actual text instead of an image of text.</p><h3>Logos</h3><p>Provide alt text that identifies the brand represented by the logo.</p><h3>Buttons</h3><p>When writing alt text for buttons, the alt text should describe the action or function of the button, not what it looks like.</p><ul><li>Don’t start your alt text with “Button”.</li><li>Use clear phrases such as “Search this page,” “Save your document,” “Print this page,” or “Submit”.</li></ul><h3>Groups of images</h3><p>If multiple images form a single concept, provide a text alternative for the group. Individual images that convey additional meaningful information may also need their own alternatives.</p><figure class="lesson-media"><img style="width: 50%; height:auto;" alt="Three illustrations demonstrate osmosis in red blood cells: cells swell and may rupture in a hypotonic solution, retain their normal shape in an isotonic solution, and shrink in a hypertonic solution." loading="lazy" src="https://teaching.ucla.edu/wp-content/uploads/2026/12/blood-cells-for-alt-text-1024x753.jpg"/><figcaption>Example of a group of illustrations communicating one scientific concept: osmosis in red blood cells.</figcaption></figure></section>
 <section id="decorative"><h2>What about decorative images?</h2><p>If an image conveys no relevant information and has no function, mark it as decorative.</p><h3>Bruin Learn</h3><p>Check the “decorative” box located under the alternative text field. The HTML will show an empty alternative text attribute: <code>alt=""</code>.</p><h3>Google Slides and Docs</h3><p>Check the available decorative-image options in your application and verify the resulting accessibility. Typing the literal characters <code>alt=""</code> into a description field is not equivalent to an empty HTML alt attribute.</p><h3>Microsoft Word and PowerPoint</h3><p>Check the “Mark as decorative” box.</p></section>
 <section id="long"><h2>When alt text isn’t enough: Long descriptions</h2><p>Some visuals contain too much meaningful information to communicate effectively through alt text alone. Examples may include:</p><ul><li>Complex charts</li><li>Graphs</li><li>Maps</li><li>Scientific diagrams</li><li>Detailed illustrations</li><li>Infographics</li></ul><p>In these cases, provide a concise text alternative and a long description. Identify the visual and indicate where the long description is located, such as “Long description located below diagram.” If the description is on another page, provide an accessible link near the image.</p><p>Think about the instructional purpose and what the student needs to know about the item when writing a long description. What would I explain verbally if a student couldn’t see the visual? For a chart, this might include:</p><ul><li>What is being measured</li><li>The variables or categories being compared</li><li>Important values</li><li>Major trends or patterns</li><li>Significant differences</li><li>The conclusion students should draw from the visualization</li></ul></section>
-<section class="lesson-media" id="video"><h2>Watch and learn</h2><div class="media-placeholder">Instructional video space</div><p>Video and transcript coming soon.</p></section><section class="lesson-check" id="checklist"><h2>Quick checklist</h2><ul><li>Identify the purpose of the visual in context.</li><li>Communicate meaningful information concisely.</li><li>Make meaningful text in images accessible.</li><li>Describe the function of image buttons.</li><li>Mark purely decorative images appropriately.</li><li>Provide long descriptions for complex visuals when needed.</li></ul></section><section id="references"><h2>Resources</h2><ul><li><a href="https://www.w3.org/WAI/tutorials/images/">W3C WAI: Images tutorial</a></li><li><a href="https://www.w3.org/WAI/tutorials/images/decision-tree/">W3C WAI: Alt decision tree</a></li><li><a href="https://www.w3.org/WAI/tutorials/images/complex/">W3C WAI: Complex images</a></li></ul></section><nav aria-label="Tutorial navigation" class="lesson-bottom"><a href="techniques.html">← All tutorials</a><a href="accessible-tables.html">Next tutorial: Accessible tables →</a></nav></article></div></main>
+
+
+<section class="lesson-media" id="video">
+  <h2>Watch and learn</h2>
+
+  <div class="video-container">
+    <iframe
+      src="https://www.youtube-nocookie.com/embed/ime14Z9KXFw?si=TTUNvL2RaTJWNH-7"
+      title="How to write meaningful alternative text"
+      allowfullscreen
+      loading="lazy">
+    </iframe>
+  </div>
+
+  <p>Video transcript:</p>
+  <p>0:000 seconds: Accessibility and instruction. Alt text. Alt text provides a brief description of an image</p>
+<p>0:07 seconds: that enables screen readers to describe the image to blind or low vision individuals. When creating alt text, describe the image as if you were</p>
+<p>0:15 seconds:explaining it to a blind or low vision student. What is the image meant to convey within the context of the course?</p>
+
+</section>
+
+
+<section class="lesson-check" id="checklist"><h2>Quick checklist</h2><ul><li>Identify the purpose of the visual in context.</li><li>Communicate meaningful information concisely.</li><li>Make meaningful text in images accessible.</li><li>Describe the function of image buttons.</li><li>Mark purely decorative images appropriately.</li><li>Provide long descriptions for complex visuals when needed.</li></ul></section><section id="references"><h2>Resources</h2><ul><li><a href="https://www.w3.org/WAI/tutorials/images/">W3C WAI: Images tutorial</a></li><li><a href="https://www.w3.org/WAI/tutorials/images/decision-tree/">W3C WAI: Alt decision tree</a></li><li><a href="https://www.w3.org/WAI/tutorials/images/complex/">W3C WAI: Complex images</a></li></ul></section><nav aria-label="Tutorial navigation" class="lesson-bottom"><a href="techniques.html">← All tutorials</a><a href="accessible-tables.html">Next tutorial: Accessible tables →</a></nav></article></div></main>
 <!-- =======================================================
        FOOTER
        ======================================================= -->
